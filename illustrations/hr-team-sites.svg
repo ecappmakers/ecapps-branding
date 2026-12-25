@@ -3,7 +3,7 @@
   <path d="M108 116C130 84 170 66 206 64M274 64C312 66 352 84 374 116" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="3" stroke-dasharray=".1 9"/>
   <path d="M44 214H150V300H44z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M138 214H148.75V298.75H138z" fill="var(--ec-art-shade, #e9eef5)"/>
-  <path d="M56 240H98V276H56zM108 240H138V300H108z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M56 240H98V276H56z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M36 188H158L164 214H30z" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M57 189.2H77L74.5 212.8H52zM97.5 189.2H117L118.5 212.8H96.5zM137 189.2H157L162.4 212.8H140z" fill="var(--ec-art-on, #ffffff)" fill-opacity=".9"/>
   <path d="M36 188H158L164 214H30z" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>

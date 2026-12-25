@@ -4,9 +4,9 @@
   <path d="M166 262H186V292H166z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M146 292H206V300H146z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M122 170V162a8 8 0 0 1 8-8H222a8 8 0 0 1 8 8V170z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <g transform="rotate(-6 176 150)">
-  <path d="M132 110H220V176H132z" fill="var(--ec-art-accent, #10ac84)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <path d="M133.500 111.500L176 146L218.500 111.500" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <g transform="rotate(-6 194 150)">
+  <path d="M162 126H226V176H162z" fill="var(--ec-art-accent, #10ac84)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M163.500 127.500L194 151L224.500 127.500" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   </g>
   <path d="M122 170H230V256a8 8 0 0 1-8 8H130a8 8 0 0 1-8-8z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M216 178H228.750V256a6.750 6.750 0 0 1-6.750 6.750H216z" fill="var(--ec-art-shade, #e9eef5)"/>

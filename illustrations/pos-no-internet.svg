@@ -4,7 +4,7 @@
   <path d="M349 119A27 27 0 0 1 387 119M335 105A47 47 0 0 1 401 105" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="6" stroke-dasharray=".1 12.500"/>
   <path d="M356 300L366 146H370L380 300M364.500 168L372.500 192L361.500 216L375.500 240L359 264L379 292M371.500 168L363.500 192L374.500 216L360.500 240L377 264L357 292" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <circle cx="368" cy="140" r="6" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <path d="M100 118V300M284 118V300" stroke="var(--ec-art-ink, #334155)" stroke-width="5"/>
+  <path d="M100 118V226M284 118V226" stroke="var(--ec-art-ink, #334155)" stroke-width="5"/>
   <g transform="translate(170 304)" stroke="var(--ec-art-ink, #334155)" stroke-width="2">
   <path d="M-20-126C-30-116-32-100-28-80" stroke-width="14"/><path d="M-20-126C-30-116-32-100-28-80" stroke="var(--ec-art-paper, #ffffff)" stroke-width="10"/>
   <path d="M20-126C30-116 34-104 44-96" stroke-width="14"/><path d="M20-126C30-116 34-104 44-96" stroke="var(--ec-art-paper, #ffffff)" stroke-width="10"/>

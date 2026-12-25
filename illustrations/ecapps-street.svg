@@ -37,8 +37,8 @@
   <path d="M560 236H714V246H560zM560 176H714V186H560z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M784 226H888V300H784z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M792 234H852V300H792z" fill="var(--ec-art-glow, #fdf0d3)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <path d="M822 235V244" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/><path d="M812 253a10 9 0 0 1 20 0z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
-  <path d="M806 278L834 264" stroke="var(--ec-art-ink, #334155)" stroke-width="5"/><path d="M813 276V299M828 268V299M806 299H834" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M822 272L808 298M822 272L836 298M822 272V298" stroke="#3b3340" stroke-width="2.500"/>
+  <path d="M815 252L818 246H826L829 252z" fill="var(--ec-art-stone, #cbd5e1)" stroke="#3b3340" stroke-width="2"/><rect x="803" y="252" width="38" height="22" rx="4" fill="var(--ec-art-paper, #ffffff)" stroke="#3b3340" stroke-width="2.500"/><circle cx="822" cy="263" r="7" fill="var(--ec-art-accent, #3f6ad8)" stroke="#3b3340" stroke-width="2.500"/>
   <path d="M860 236H880V300H860z" fill="var(--ec-art-accent, #3f6ad8)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M768 158H900V226H768z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/><path d="M888 159.250H898.750V224.750H888z" fill="var(--ec-art-shade, #e9eef5)"/>
   <path d="M782 176H876V206H782z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/><path d="M805.500 176V206M829 176V206M852.500 176V206" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
