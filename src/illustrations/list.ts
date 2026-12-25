@@ -146,6 +146,18 @@ export const ILLUSTRATIONS = [
     "product": "inv8",
     "shows": "A guest in a wheelchair showing an entry pass at the door, and being let in",
     "use": "Entry passes and checking guests in at the door."
+  },
+  {
+    "name": "devsuite-workbench",
+    "product": "devsuite",
+    "shows": "A tidy workbench with a laptop, tools hanging in their places",
+    "use": "First visit and overview pages of DevSuite, and a workspace without tools yet."
+  },
+  {
+    "name": "service-delivery-agent",
+    "product": "service-delivery",
+    "shows": "A server rack with one lamp on, connected to the server its agent runs on",
+    "use": "Connecting an agent in Service Delivery, and a list without servers. The green lamp means connected, so not for a lost connection."
   }
 ] as const satisfies readonly IllustrationInfo[];
 

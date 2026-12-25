@@ -26,3 +26,5 @@ export { pixosChoosingPhotos } from './pixos-choosing-photos.js';
 export { inv8Invitation } from './inv8-invitation.js';
 export { inv8Guests } from './inv8-guests.js';
 export { inv8EntryPass } from './inv8-entry-pass.js';
+export { devsuiteWorkbench } from './devsuite-workbench.js';
+export { serviceDeliveryAgent } from './service-delivery-agent.js';
