@@ -44,11 +44,15 @@ All colours are variables with a fallback, so a picture follows light and dark m
 
 Greys come from the shared UI. Product colours come from `tokens/branding_tokens.json`; HR uses the shared indigo, like its Android icon. Shared pictures (`product: null`) are indigo and take the product's colour where one is named.
 
-Skin tones are fixed: `#d09a70`, `#b67a52`, `#8a5636`. Hair is `#3b3340`. Vary them within the set.
+Skin tones are fixed: `#d09a70`, `#b67a52`, `#8a5636`. Hair is `#3b3340`. Vary them within the set. Thin lines on `sun` and `glow` (the ₹ on a coin, a lamp in a lit room) use `#3b3340` too, because `ink` turns light on dark screens.
 
 ## People
 
 Only where the scene needs them. About seven heads tall, no face, calm posture, everyday Indian work or campus clothes. Seen from behind where they walk into a place. If a figure looks awkward, draw the scene without it.
+
+## The same thing means the same everywhere
+
+The front door with the round window is the way in: open with the light on (welcome), closed with a rope (no access). A letter is something sent to a person. Dotted arcs are a signal, grey when it is lost. A green tick stands only where something is confirmed.
 
 ## Never
 
