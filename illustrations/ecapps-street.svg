@@ -26,7 +26,7 @@
   <path d="M372 294H420V300H372z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M736 300V84M750 300V84M736 288L750 270L736 252L750 234L736 216L750 198L736 180L750 162L736 144L750 126L736 108L750 90" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M604 72H790V84H604z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <path d="M616 84L628 72L640 84L652 72L664 84L676 72L688 84L700 72L712 84L724 72M762 72L774 84" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M616 84L628 72L640 84L652 72L664 84L676 72L688 84L700 72L712 84L724 72M762 72L774 84" stroke="#3b3340" stroke-width="2"/>
   <path d="M743 50L640 72M743 50L784 72M736 72L743 50L750 72" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M770 84H790V104H770z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/><path d="M728 84H756V104H728z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/><path d="M734 90H744V98H734z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M632 84V122M632 122L612 136M632 122L652 136" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/><path d="M602 136H662V146H602z" fill="var(--ec-art-accent, #3f6ad8)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>

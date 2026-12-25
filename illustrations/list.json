@@ -46,7 +46,7 @@
   { "name": "masterflow-parent-gate", "product": "masterflow", "shows": "A father walking his daughter through the school gate", "use": "Pages for parents, admission, and a parent signing in for the first time." },
   { "name": "pixos-first-gallery", "product": "pixos", "shows": "Empty picture frames on a wall, the middle one lit and waiting for a photo", "use": "App pages of PixOS: no gallery yet, or a gallery without photos. Not for its landing page." },
   { "name": "pixos-choosing-photos", "product": "pixos", "shows": "Photos on a light table, two of them marked as chosen", "use": "App pages of PixOS: clients choosing their photos. Not for its landing page." },
-  { "name": "inv8-invitation", "product": "inv8", "shows": "An invitation card with a lotus coming out of its envelope", "use": "Making or sending an invitation, and a list without invitations." },
+  { "name": "inv8-invitation", "product": "inv8", "shows": "An invitation card with a flower coming out of its envelope", "use": "Making or sending an invitation, and a list without invitations." },
   { "name": "inv8-guests", "product": "inv8", "shows": "Two guests entering a hall decorated with drapes and marigolds", "use": "The guest list, replies, and the event page before guests are added." },
   { "name": "inv8-entry-pass", "product": "inv8", "shows": "A guest in a wheelchair showing an entry pass at the door, and being let in", "use": "Entry passes and checking guests in at the door." },
   { "name": "devsuite-workbench", "product": "devsuite", "shows": "A tidy workbench with a laptop, tools hanging in their places", "use": "First visit and overview pages of DevSuite, and a workspace without tools yet." },

@@ -58,18 +58,18 @@ Skin tones are fixed: `#d09a70`, `#b67a52`, `#8a5636`. Hair is `#3b3340`. Vary t
 
 ## People
 
-Only where the scene needs them. About seven heads tall, no face, calm posture, everyday Indian work or campus clothes. Seen from behind where they walk into a place. If a figure looks awkward, draw the scene without it.
+Only where the scene needs them. About seven heads tall, no face, calm posture, everyday Indian work or campus clothes. Seen from behind where they walk into a place. They never cover what the picture is about: a list, a sign, a parcel. Things in their hands keep a believable size. If a figure looks awkward, draw the scene without it.
 
 ## The same thing means the same everywhere
 
-The front door with the round window is the way in: open with the light on (welcome), closed with a rope (no access). A letter is something sent to a person. Dotted arcs are a signal, grey when it is lost. A green tick stands only where something is confirmed.
+The front door with the round window is the way in: open with the light on (welcome), closed with a rope (no access). A letter is something sent to a person. Dotted arcs are a signal, grey when it is lost. A green tick stands only where something is confirmed. A rope across the way means no access, so there is none at an open door. Coins are yellow, whatever the product's colour.
 
 ## Never
 
-Flags, religious or political signs, real brands or payment marks, real people, a code that can be scanned, blobs with floating icons, cartoon faces, emoji.
+Flags, religious or political signs (a lotus or an open palm is a party's sign in India), real brands or payment marks, real people, a code that can be scanned, blobs with floating icons, cartoon faces, emoji.
 
 ## Adding a picture
 
 1. Draw `name.svg` and `small/name.svg`, using only the colour variables above. Prefix any `id` with the picture's name.
 2. Add it to `list.json` with what it shows and when to use it.
-3. Run `npm run illustrations`, which checks the rules it can check, then `npm run build`, then `npm run gallery` and look at it on light and dark at 96, 240 and 480 px.
+3. Run `npm run illustrations`, which checks the rules it can check, then `npm run build`, then `npm run gallery -- <output.html>` and look at it on light and dark at 96, 240 and 480 px.

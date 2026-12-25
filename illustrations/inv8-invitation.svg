@@ -15,6 +15,6 @@
   <path d="M352.75 184.3V292a6.75 6.75 0 0 1-6.75 6.75H338V192.5z" fill="var(--ec-art-deep, #c23fdf)"/>
   <path d="M134 294L206 236M346 294L274 236" stroke="var(--ec-art-on, #ffffff)" stroke-width="2" stroke-opacity=".55"/>
   <path d="M240 222c5-5 12-2 12 4c6-2 11 4 8 9c6 2 6 10 0 12c3 6-2 11-8 9c0 7-8 9-12 4c-4 5-12 3-12-4c-6 2-11-3-8-9c-6-2-6-10 0-12c-3-5 2-11 8-9c0-6 7-9 12-4z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <path d="M240 233a8 8 0 1 1-.1 0z" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
-  <circle cx="240" cy="241" r="2.5" fill="var(--ec-art-ink, #334155)"/>
+  <path d="M240 233a8 8 0 1 1-.1 0z" stroke="#3b3340" stroke-width="2"/>
+  <circle cx="240" cy="241" r="2.5" fill="#3b3340"/>
 </svg>

@@ -69,7 +69,7 @@
   <path d="M-9-134C-18-132-23-129-23-120L-21-78H21L23-120C23-129 18-132 9-134z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M-5-143H5V-133H-5z" fill="#b67a52" stroke="var(--ec-art-ink, #334155)" stroke-width="1.6"/>
   <path d="M-13-146C-17-164-10-174 0-174S17-164 13-146C6-141-6-141-13-146z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
-  <path d="M-14-154C-6-150 6-156 12-166M-12-164C-6-160 2-164 6-172" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M-14-154C-6-150 6-156 12-166M-12-164C-6-160 2-164 6-172" stroke="#3b3340" stroke-width="1.5"/>
   </g>
   <path d="M92 282H100V300H92zM156 282H164V300H156zM182 282H190V300H182zM246 282H254V300H246zM272 282H280V300H272zM336 282H344V300H336z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <rect x="84" y="236" width="88" height="20" rx="3" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>

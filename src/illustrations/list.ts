@@ -289,7 +289,7 @@ export const ILLUSTRATIONS = [
   {
     "name": "inv8-invitation",
     "product": "inv8",
-    "shows": "An invitation card with a lotus coming out of its envelope",
+    "shows": "An invitation card with a flower coming out of its envelope",
     "use": "Making or sending an invitation, and a list without invitations."
   },
   {

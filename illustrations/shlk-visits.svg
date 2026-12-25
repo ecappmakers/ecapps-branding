@@ -12,7 +12,7 @@
   <path d="M-6-144H6V-132H-6z" fill="#8a5636"/>
   <path d="M-13-134V-122M13-134V-122" stroke-width="3.500"/>
   <rect x="-17" y="-124" width="34" height="44" rx="8" fill="var(--ec-art-sun, #f5b83d)"/>
-  <path d="M-10-102H10V-88H-10z"/>
+  <path d="M-10-102H10V-88H-10z" stroke="#3b3340"/>
   <circle cx="-11.500" cy="-152" r="3" fill="#8a5636"/><circle cx="11.500" cy="-152" r="3" fill="#8a5636"/>
   <path d="M-12-154C-13-166-7-171 0-171S13-166 12-154C12-145 7-140 0-140S-12-145-12-154z" fill="#3b3340"/>
   </g>

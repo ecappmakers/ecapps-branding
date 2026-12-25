@@ -8,5 +8,5 @@
   <circle cx="55" cy="30" r="2" fill="var(--ec-art-ink, #334155)"/>
   <path d="M55 31C53.5 36 58 36.5 57.5 40" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
   <path d="M57.5 37.5L64 42.5V54H51V42.5z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
-  <circle cx="57.5" cy="43" r="1.5" fill="var(--ec-art-ink, #334155)"/>
+  <circle cx="57.5" cy="43" r="1.5" fill="#3b3340"/>
 </svg>

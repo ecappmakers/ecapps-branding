@@ -24,8 +24,8 @@
   <circle cx="302" cy="184" r="3" fill="var(--ec-art-ink, #334155)"/>
   <path d="M302 193C298 202 306 206 303 214" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M304 210L317 221L313 254L288 251L292 218z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
-  <circle cx="303" cy="221" r="2.5" fill="var(--ec-art-ink, #334155)"/>
-  <path d="M298 234L307 235M297 242L304 243" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <circle cx="303" cy="221" r="2.5" fill="#3b3340"/>
+  <path d="M298 234L307 235M297 242L304 243" stroke="#3b3340" stroke-width="2"/>
   <rect x="68" y="258" width="56" height="38" rx="4" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M68 270V262a4 4 0 0 1 4-4H120a4 4 0 0 1 4 4V270z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M91 265H101V276H91z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
