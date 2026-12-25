@@ -18,3 +18,6 @@ export { posGoodsBack } from './pos-goods-back.js';
 export { posCashCount } from './pos-cash-count.js';
 export { posReceiptPrinter } from './pos-receipt-printer.js';
 export { posNoInternet } from './pos-no-internet.js';
+export { shlkShortRoad } from './shlk-short-road.js';
+export { shlkFirstLink } from './shlk-first-link.js';
+export { shlkVisits } from './shlk-visits.js';

@@ -98,6 +98,24 @@ export const ILLUSTRATIONS = [
     "product": "pos",
     "shows": "A market stall that goes on selling beside a mast without signal",
     "use": "Selling while the counter is offline, where that works. For a page that can't load, use no-internet."
+  },
+  {
+    "name": "shlk-short-road",
+    "product": "shlk",
+    "shows": "A straight bridge over a valley, with the long winding road below it",
+    "use": "What SHLK does: first visit, overview and sign-up pages."
+  },
+  {
+    "name": "shlk-first-link",
+    "product": "shlk",
+    "shows": "A signpost with its first sign and a dotted place for the next one",
+    "use": "An empty list of links. Put the button that makes the first one below it."
+  },
+  {
+    "name": "shlk-visits",
+    "product": "shlk",
+    "shows": "A visitor walking through a turnstile that counts",
+    "use": "Visits of a link, before the first one and where counting is explained."
   }
 ] as const satisfies readonly IllustrationInfo[];
 

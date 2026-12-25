@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #10ac84)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M20 300C30 236 44 190 74 186H138C152 212 168 282 214 300z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M460 300C450 236 436 190 406 186H342C328 212 312 282 266 300z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M78 202C142 204 140 226 98 230C40 234 56 266 116 266C164 266 184 284 240 284C296 284 316 266 364 266C424 266 440 234 382 230C340 226 338 204 402 202" stroke="var(--ec-art-ink, #334155)" stroke-width="4" stroke-dasharray=".01 9.500"/>
+  <path d="M156 118V228M324 118V228" stroke="var(--ec-art-ink, #334155)" stroke-width="7"/>
+  <path d="M156 118C190 158 220 168 240 168S290 158 324 118M156 118L96 174M324 118L384 174" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M172 134V174M188 148V174M204 158V174M220 165V174M240 168V174M260 165V174M276 158V174M292 148V174M308 134V174M136 137V174M116 155V174M344 137V174M364 155V174" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <rect x="84" y="174" width="312" height="12" rx="2" fill="var(--ec-art-accent, #10ac84)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M20 300H448M456 300H464" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M420 180C410 160 394 150 394 131a26 26 0 0 1 52 0C446 150 430 160 420 180z" fill="var(--ec-art-accent, #10ac84)"/><circle cx="420" cy="130" r="9" fill="var(--ec-art-on, #ffffff)"/>
+</svg>
