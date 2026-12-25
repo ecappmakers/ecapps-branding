@@ -21,3 +21,5 @@ export { masterflowCanteen } from './masterflow-canteen.js';
 export { masterflowFees } from './masterflow-fees.js';
 export { masterflowResults } from './masterflow-results.js';
 export { masterflowParentGate } from './masterflow-parent-gate.js';
+export { pixosFirstGallery } from './pixos-first-gallery.js';
+export { pixosChoosingPhotos } from './pixos-choosing-photos.js';

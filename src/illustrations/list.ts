@@ -116,6 +116,18 @@ export const ILLUSTRATIONS = [
     "product": "masterflow",
     "shows": "A father walking his daughter through the school gate",
     "use": "Pages for parents, admission, and a parent signing in for the first time."
+  },
+  {
+    "name": "pixos-first-gallery",
+    "product": "pixos",
+    "shows": "Empty picture frames on a wall, the middle one lit and waiting for a photo",
+    "use": "App pages of PixOS: no gallery yet, or a gallery without photos. Not for its landing page."
+  },
+  {
+    "name": "pixos-choosing-photos",
+    "product": "pixos",
+    "shows": "Photos on a light table, two of them marked as chosen",
+    "use": "App pages of PixOS: clients choosing their photos. Not for its landing page."
   }
 ] as const satisfies readonly IllustrationInfo[];
 
