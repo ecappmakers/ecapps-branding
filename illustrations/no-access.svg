@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M168 284V136a72 72 0 0 1 144 0V284z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M182 128a58 58 0 0 1 116 0z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M240 128V70M240 128L199 87M240 128L281 87" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M222 128a18 18 0 0 1 36 0z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M182 140H240V284H182z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M240 140H298V284H240z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M192 152H230V204H192zM192 218H230V272H192zM250 152H288V204H250zM250 218H288V272H250z" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="2"/>
+  <path d="M233 200V222M247 200V222" stroke="var(--ec-art-ink, #334155)" stroke-width="4"/>
+  <path d="M166 284H314V292H166zM132 292H348V300H132z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M146 232C172 280 308 280 334 232" stroke="var(--ec-art-ink, #334155)" stroke-width="13"/>
+  <path d="M146 232C172 280 308 280 334 232" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="8"/>
+  <path d="M142 222H150V292H142zM330 222H338V292H330z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M139 228H153V237H139zM327 228H341V237H327z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <circle cx="146" cy="214" r="9" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/><circle cx="334" cy="214" r="9" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M126 300c0-6 8-9 20-9s20 3 20 9zM314 300c0-6 8-9 20-9s20 3 20 9z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <circle cx="240" cy="262" r="22" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M229 262H251" stroke="var(--ec-art-on, #ffffff)" stroke-width="6"/>
+</svg>

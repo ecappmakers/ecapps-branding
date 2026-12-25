@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" width="96" height="72" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M12 62a36 36 0 0 1 72 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M22 24H74V62H22z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M18 19H78V24H18z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <rect x="33" y="9" width="30" height="10" rx="2" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M27 30H34V38H27zM62 30H69V38H62zM27 46H34V54H27zM62 46H69V54H62z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M39 32H57V62H39z" fill="var(--ec-art-glow, #fdf0d3)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M48 32V62" stroke="#3b3340" stroke-width="1.5"/>
+  <path d="M36 48H60" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="4"/>
+  <path d="M47 49L42 59.500L46 58.500L48 61L49 50zM49 49L54 59.500L50 58.500L48 61L47 50z" fill="var(--ec-art-deep, #4338ca)" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M48 48C44.5 41.5 38.5 42.5 39 47.500S45 53 48 48zM48 48C51.5 41.5 57.5 42.5 57 47.500S51 53 48 48z" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="2.5" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M10 62H82M88 62H90" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+</svg>

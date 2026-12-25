@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="134" y="86" width="148" height="214" rx="10" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M270 87.25H272a8.75 8.75 0 0 1 8.75 8.75V290a8.75 8.75 0 0 1-8.75 8.75H270z" fill="var(--ec-art-deep, #4338ca)"/>
+  <path d="M148 108H268V286H148z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M180 86h12a16 16 0 0 1 32 0h12a4 4 0 0 1 4 4v24H176V90a4 4 0 0 1 4-4z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <circle cx="208" cy="86" r="5" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M200 150H250M200 196H240M200 242H250" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="4"/>
+  <circle cx="174" cy="150" r="13" fill="var(--ec-art-ok, #10a672)"/><circle cx="174" cy="196" r="13" fill="var(--ec-art-ok, #10a672)"/><circle cx="174" cy="242" r="13" fill="var(--ec-art-ok, #10a672)"/>
+  <path d="M168 150.500l4.5 4.5 8-9M168 196.500l4.5 4.5 8-9M168 242.500l4.5 4.5 8-9" stroke="#ffffff" stroke-width="3"/>
+  <path d="M332 236C324 226 340 220 332 208M348 236C340 226 356 220 348 208" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="2.5"/>
+  <path d="M366 256H372a10 10 0 0 1 0 20H362" stroke="var(--ec-art-ink, #334155)" stroke-width="9"/>
+  <path d="M366 256H372a10 10 0 0 1 0 20H362" stroke="var(--ec-art-sun, #f5b83d)" stroke-width="4"/>
+  <path d="M312 248H368V264C368 282 356 292 340 292S312 282 312 264z" fill="var(--ec-art-sun, #f5b83d)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M300 291H384C382 297 376 300 370 300H314C308 300 302 297 300 291z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+</svg>
