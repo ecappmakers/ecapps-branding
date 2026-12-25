@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #f39c12)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M121 208H175V300H121z" fill="var(--ec-art-paper, #ffffff)"/>
+  <path d="M160 208H174V300H160z" fill="var(--ec-art-shade, #e9eef5)"/>
+  <path d="M122 208V300M174 208V300" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M218 112H378V164H218z" fill="var(--ec-art-paper, #ffffff)"/>
+  <path d="M218 150H378V164H218z" fill="var(--ec-art-shade, #e9eef5)"/>
+  <path d="M218 112H378V164H218" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M370 113V163" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="2"/>
+  <path d="M244 131H262M270 131H296M304 131H314" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="2.5"/>
+  <path d="M119 188A79 79 0 0 1 198 109V167A21 21 0 0 0 177 188z" fill="var(--ec-art-accent, #f39c12)"/>
+  <path d="M163 188A35 35 0 0 1 198 153V167A21 21 0 0 0 177 188z" fill="var(--ec-art-deep, #e67e22)"/>
+  <path d="M119 188A79 79 0 0 1 198 109V167A21 21 0 0 0 177 188z" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="112" y="186" width="72" height="26" rx="5" fill="var(--ec-art-accent, #f39c12)"/>
+  <path d="M168 186H179a5 5 0 0 1 5 5V207a5 5 0 0 1-5 5H168z" fill="var(--ec-art-deep, #e67e22)"/>
+  <rect x="112" y="186" width="72" height="26" rx="5" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="196" y="102" width="26" height="72" rx="5" fill="var(--ec-art-accent, #f39c12)"/>
+  <path d="M196 158H222V169a5 5 0 0 1-5 5H201a5 5 0 0 1-5-5z" fill="var(--ec-art-deep, #e67e22)"/>
+  <rect x="196" y="102" width="26" height="72" rx="5" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+</svg>

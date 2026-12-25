@@ -81,6 +81,7 @@ const groups = [
   ['hr', 'eCapps HR', 'hr'], ['store', 'eCapps Store', 'store'], ['pos', 'eCapps POS', 'pos'], ['masterflow', 'MasterFlow', 'masterflow'],
   ['inv8', 'Inv8', 'inv8'], ['pixos', 'PixOS', 'pixos', 'For the pages inside the app. The landing page keeps its own design.'], ['shlk', 'SHLK', 'shlk'],
   ['devsuite', 'DevSuite', 'devsuite'], ['service-delivery', 'Service Delivery', 'service-delivery'], ['ecapps', 'Company site', 'ecapps'],
+  ['friends-electricals', 'Friends Electricals', 'friends-electricals', 'One for each group of goods on its website.'],
 ].map(([id, name, product, note]) => ({ id, name, note, pictures: list.filter(p => p.product === product) })).filter(g => g.pictures.length);
 const missing = list.filter(p => !groups.some(g => g.pictures.includes(p)));
 if (missing.length) throw new Error('Not in any group: ' + missing.map(p => p.name).join(', '));
