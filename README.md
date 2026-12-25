@@ -14,6 +14,12 @@
 
 ---
 
+## MasterFlow: one blue, one cap (proposal, not in the apps yet)
+
+`tokens/branding_tokens.json` has `masterflow.one_blue`: `color` on light pages, `dark_color` on dark ones, each with the text colour that goes on it. `logos/masterflow/` has the cap: `icon` from 48 px, `icon-small` at 16 and 32 px, `icon-full` where the system cuts the shape (iPhone, Android), `icon-one-colour` for one colour only, the PNGs, `favicon.ico`, and the three Android launcher files. The older MasterFlow colours stay until the apps have changed over.
+
+---
+
 ## Illustrations
 
 Pictures for empty lists, errors, sign-in pages and product scenes, in `illustrations/`. They follow light and dark mode and the product's colour. How they are drawn: `illustrations/STYLE.md`.
