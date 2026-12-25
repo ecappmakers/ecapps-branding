@@ -124,8 +124,9 @@ for (const p of list) {
   }, null, 2) + '\n';
   files['head.html'] = [
     '<link rel="icon" href="/favicon.ico" sizes="48x48">',
-    p.bitmap ? '<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">' : '<link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">',
-    '<link rel="apple-touch-icon" href="/apple-touch-icon.png">', '<link rel="manifest" href="/manifest.json">', ...(p.theme ? [`<meta name="theme-color" content="${p.theme}">`] : []),
+    // data-product is on the sharpest one: the shared header shows that picture as the product's logo
+    p.bitmap ? '<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">' : `<link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg" data-product="${p.product}">`,
+    `<link rel="apple-touch-icon" href="/apple-touch-icon.png"${p.bitmap ? ` data-product="${p.product}"` : ''}>`, '<link rel="manifest" href="/manifest.json">', ...(p.theme ? [`<meta name="theme-color" content="${p.theme}">`] : []),
   ].join('\n') + '\n';
   const folder = path.join(root, p.product);
   fs.mkdirSync(folder, { recursive: true });
