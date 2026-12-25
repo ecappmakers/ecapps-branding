@@ -22,8 +22,8 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     id: 'devsuite',
     name: 'DevSuite',
     shortName: 'DevSuite',
-    tagline: 'Developer Suite & Cloud Tools',
-    description: 'High-velocity developer utilities, system monitors, and cloud infrastructure operations.',
+    tagline: 'Tools for developers',
+    description: 'Tools for developers, in the browser.',
     brandColor: '#3f6ad8',
     accentColor: '#6610f2',
     heroGradient: 'linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6610f2 100%)',
@@ -43,10 +43,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   pixos: {
     id: 'pixos',
-    name: 'Pixos',
-    shortName: 'Pixos',
-    tagline: 'Digital Asset & Media Operating System',
-    description: 'Enterprise image processing, generative media studio, and intelligent CDN delivery.',
+    name: 'PixOS',
+    shortName: 'PixOS',
+    tagline: 'Photo galleries for clients',
+    description: 'Share photo galleries with your clients.',
     brandColor: '#8854d0',
     accentColor: '#a55eea',
     heroGradient: 'linear-gradient(135deg, #2c1654 0%, #4b238c 50%, #8854d0 100%)',
@@ -69,8 +69,8 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     id: 'inv8',
     name: 'Inv8',
     shortName: 'Inv8',
-    tagline: 'Smart Event & Guest Invoicing OS',
-    description: 'Cryptographic passes, dynamic pricing, seating orchestrations, and guest registration.',
+    tagline: 'Event invitations',
+    description: 'Invitations, guest replies and check-in at the door.',
     brandColor: '#e056fd',
     accentColor: '#ff7979',
     heroGradient: 'linear-gradient(135deg, #440a67 0%, #8c1d8c 50%, #e056fd 100%)',
@@ -90,10 +90,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   pos: {
     id: 'pos',
-    name: 'EC POS',
+    name: 'eCapps POS',
     shortName: 'POS',
-    tagline: 'Point of Sale & Retail Checkout OS',
-    description: 'High-speed retail counter billing, barcode scanning, offline sync, and shift closures.',
+    tagline: 'The billing counter for your shop',
+    description: 'Billing at the counter, with stock shared with your online store.',
     brandColor: '#ff9f43',
     accentColor: '#ee5253',
     heroGradient: 'linear-gradient(135deg, #803000 0%, #c44500 50%, #ff9f43 100%)',
@@ -114,10 +114,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   store: {
     id: 'store',
-    name: 'EC Store',
+    name: 'eCapps Store',
     shortName: 'Store',
-    tagline: 'Modern Commerce & Digital Storefront',
-    description: 'Omnichannel inventory, product catalog, cart checkout, and customer engagement.',
+    tagline: 'Sell online',
+    description: 'Sell online, with stock shared with the counter.',
     brandColor: '#10ac84',
     accentColor: '#1dd1a1',
     heroGradient: 'linear-gradient(135deg, #054030 0%, #0a7358 50%, #10ac84 100%)',
@@ -138,10 +138,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   shlk: {
     id: 'shlk',
-    name: 'shlk.in',
-    shortName: 'ShortLink',
-    tagline: 'High-Performance URL Routing & Analytics',
-    description: 'Enterprise link shortening, vanity routing, deep linking, and clickstream intelligence.',
+    name: 'SHLK',
+    shortName: 'SHLK',
+    tagline: 'Short links and QR codes',
+    description: 'Short links and QR codes.',
     brandColor: '#10ac84',
     accentColor: '#00d2d3',
     heroGradient: 'linear-gradient(135deg, #063d30 0%, #0a6952 50%, #10ac84 100%)',
@@ -160,12 +160,56 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     </svg>`
   },
 
+  hr: {
+    id: 'hr',
+    name: 'eCapps HR',
+    shortName: 'HR',
+    tagline: 'Attendance, expenses and payroll',
+    description: 'Attendance, expenses and payroll for your staff.',
+    brandColor: '#4338ca',
+    accentColor: '#6366f1',
+    heroGradient: 'linear-gradient(135deg, #1e1b4b 0%, #4338ca 60%, #6366f1 100%)',
+    iconClass: 'pe-7s-users',
+    portalUrl: 'https://hr.dev.ecapps.in',
+    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
+      <defs>
+        <linearGradient id="gradHr" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6366f1"/>
+          <stop offset="100%" stop-color="#4338ca"/>
+        </linearGradient>
+      </defs>
+      <rect width="70" height="70" rx="16" fill="url(#gradHr)"/>
+      <path transform="translate(-17.5 -17.5) scale(.972)" fill="#ffffff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.5,-3.5l5.5,5.5l11.5,-11.5l3.5,3.5z"/>
+    </svg>`
+  },
+  'service-delivery': {
+    id: 'service-delivery',
+    name: 'Service Delivery',
+    shortName: 'Service Delivery',
+    tagline: 'Deploy and watch your apps and servers',
+    description: 'Deploy and watch your apps and servers.',
+    brandColor: '#3d4f8a',
+    accentColor: '#6c7fc4',
+    heroGradient: 'linear-gradient(135deg, #1b2440 0%, #3d4f8a 60%, #6c7fc4 100%)',
+    iconClass: 'pe-7s-server',
+    portalUrl: 'https://sd.dev.ecapps.in',
+    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
+      <defs>
+        <linearGradient id="gradSd" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6c7fc4"/>
+          <stop offset="100%" stop-color="#3d4f8a"/>
+        </linearGradient>
+      </defs>
+      <rect width="70" height="70" rx="16" fill="url(#gradSd)"/>
+      <path d="M35 48 V22 M25 32 L35 22 L45 32 M20 52 H50" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>`
+  },
   masterflow: {
     id: 'masterflow',
     name: 'MasterFlow',
     shortName: 'MasterFlow',
-    tagline: 'Smart Campus & Workflow OS',
-    description: 'Enterprise education administration, student admissions, attendance, and exam management.',
+    tagline: 'Run a school or college',
+    description: 'Admissions, attendance and exams for schools and colleges.',
     brandColor: '#2e86de',
     accentColor: '#54a0ff',
     heroGradient: 'linear-gradient(135deg, #103b70 0%, #1e5ba8 50%, #2e86de 100%)',
@@ -190,8 +234,8 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     id: 'friends-electricals',
     name: 'Friends Electricals',
     shortName: 'Friends Electricals',
-    tagline: 'Electrical Wholesale & Contractor Supply',
-    description: 'B2B commercial inventory, industrial cables, power tools, and automated tax invoicing.',
+    tagline: 'Electrical supplies',
+    description: 'Electrical supplies.',
     brandColor: '#f39c12',
     accentColor: '#e67e22',
     heroGradient: 'linear-gradient(135deg, #663e00 0%, #b36b00 50%, #f39c12 100%)',
@@ -211,10 +255,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   accounts: {
     id: 'accounts',
-    name: 'EC APPS Accounts',
+    name: 'eCapps Accounts',
     shortName: 'Accounts',
-    tagline: 'Centralized Identity & Security Guardian',
-    description: 'One unified account for enterprise authentication, cryptographic security, and cloud access.',
+    tagline: 'One account for every eCapps app',
+    description: 'One account for every eCapps app.',
     brandColor: '#1e3c72',
     accentColor: '#2a5298',
     heroGradient: 'linear-gradient(135deg, #0d1b2a 0%, #1e3c72 50%, #2a5298 100%)',
@@ -236,10 +280,10 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
 
   ecapps: {
     id: 'ecapps',
-    name: 'EC APPS',
-    shortName: 'EC Apps',
-    tagline: 'Centralized Identity & Platform Ecosystem',
-    description: 'Unified ecosystem of cloud operating systems, point-of-sale, inventory, and developer tools.',
+    name: 'eCapps',
+    shortName: 'eCapps',
+    tagline: 'Software for shops, schools and studios',
+    description: 'Software for shops, schools and studios.',
     brandColor: '#3f6ad8',
     accentColor: '#16aaff',
     heroGradient: 'linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #3f6ad8 100%)',
