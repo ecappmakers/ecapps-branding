@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70">
+  <!-- The mark of the short link mark in src/index.ts, unchanged, on a full ground that a phone cuts into its own shape -->
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#10ac84"/><stop offset="100%" stop-color="#00d2d3"/></linearGradient></defs>
+  <rect width="70" height="70" fill="url(#g)"/>
+  <g id="mark" transform="translate(35 35) scale(1.18) translate(-35 -35)">
+    <path d="M28 35 C28 29 33 24 39 24 H44 C50 24 55 29 55 35 C55 41 50 46 44 46 H41" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M42 35 C42 41 37 46 31 46 H26 C20 46 15 41 15 35 C15 29 20 24 26 24 H29" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

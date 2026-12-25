@@ -1,0 +1,15 @@
+[
+  { "product": "accounts", "name": "eCapps Accounts", "short": "Accounts", "theme": "#1e3c72", "start": "/", "display": "browser" },
+  { "product": "store", "name": "eCapps Store", "short": "Store", "theme": "#10ac84", "start": "/", "display": "standalone" },
+  { "product": "pos", "name": "eCapps POS", "short": "POS", "theme": "#ff9f43", "start": "/", "display": "standalone", "windows": true },
+  { "product": "hr", "name": "eCapps HR", "short": "HR", "theme": "#4338ca", "start": "/", "display": "standalone" },
+  { "product": "masterflow", "name": "MasterFlow", "short": "MasterFlow", "theme": "#2e86de", "start": "/", "display": "standalone" },
+  { "product": "pixos", "name": "PixOS", "short": "PixOS", "start": "/studio", "display": "standalone" },
+  { "product": "madhu-manish-studio", "name": "Madhu Manish Digi Tech Studio", "short": "Madhu Manish", "theme": "#ffffff", "start": "/", "display": "browser", "bitmap": true },
+  { "product": "inv8", "name": "Inv8", "short": "Inv8", "theme": "#e056fd", "start": "/companies", "display": "standalone" },
+  { "product": "short-link", "name": "SHLK", "short": "SHLK", "theme": "#10ac84", "start": "/dashboard", "scope": "/dashboard", "display": "standalone" },
+  { "product": "devsuite", "name": "DevSuite", "short": "DevSuite", "theme": "#3f6ad8", "start": "/", "display": "standalone" },
+  { "product": "service-delivery", "name": "eCapps Service Delivery", "short": "Delivery", "theme": "#3d4f8a", "start": "/", "display": "standalone" },
+  { "product": "ecapps", "name": "EC App Makers", "short": "EC App Makers", "theme": "#ffffff", "start": "/", "display": "browser" },
+  { "product": "friends-electricals", "name": "Friends Electricals & Plumbing", "short": "Friends Electricals", "theme": "#0b2545", "start": "/", "display": "browser", "bitmap": true }
+]

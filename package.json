@@ -32,6 +32,7 @@
   "scripts": {
     "illustrations": "node scripts/illustrations.mjs",
     "gallery": "node scripts/gallery.mjs",
+    "icons": "node scripts/icons.mjs",
     "build": "tsc"
   },
   "repository": {

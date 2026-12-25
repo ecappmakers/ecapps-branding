@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 35 186 186">
+  <!-- The E of the company site (its favicon files), unchanged, without the empty border -->
+  
+  <g id="mark">
+    <path d="M190 64 H100 A36 36 0 0 0 64 100 V156 A36 36 0 0 0 100 192 H190 M160 128 H64" fill="none" stroke="#ffffff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M190 64 H100 A36 36 0 0 0 64 100 V156 A36 36 0 0 0 100 192 H190" fill="none" stroke="#000000" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 128 H64" fill="none" stroke="#f59e0b" stroke-width="32" stroke-linecap="round"/>
+  </g>
+</svg>

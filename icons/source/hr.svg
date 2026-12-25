@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <!-- The launcher icon of its Android app (ic_launcher_background and _foreground), unchanged -->
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="28.8" y1="18" x2="79.2" y2="90"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs>
+  <rect x="18" y="18" width="72" height="72" rx="17" fill="url(#g)"/>
+  <g id="mark">
+    <path fill="#ffffff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.5,-3.5l5.5,5.5l11.5,-11.5l3.5,3.5z"/>
+  </g>
+</svg>

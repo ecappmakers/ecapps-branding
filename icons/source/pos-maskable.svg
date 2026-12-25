@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70">
+  <!-- The mark of logos/pos-logo.svg, unchanged, on a full ground that a phone cuts into its own shape -->
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff9f43"/><stop offset="100%" stop-color="#ee5253"/></linearGradient></defs>
+  <rect width="70" height="70" fill="url(#g)"/>
+  <g id="mark" transform="translate(35 35) scale(1.1) translate(-45 -50)">
+    <rect x="28" y="32" width="34" height="24" rx="4" stroke="#ffffff" stroke-width="4" fill="none"/>
+    <path d="M35 56 H55 M45 56 V68" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- The logo of the studio, unchanged, on white -->
+  <rect width="500" height="500" fill="#ffffff"/>
+  <g id="mark" transform="translate(250 250) scale(0.72) translate(-248.5 -231)">
+    <image href="madhu-manish-studio.png" width="500" height="500"/>
+  </g>
+</svg>
