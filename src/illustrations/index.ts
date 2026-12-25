@@ -23,3 +23,6 @@ export { masterflowResults } from './masterflow-results.js';
 export { masterflowParentGate } from './masterflow-parent-gate.js';
 export { pixosFirstGallery } from './pixos-first-gallery.js';
 export { pixosChoosingPhotos } from './pixos-choosing-photos.js';
+export { inv8Invitation } from './inv8-invitation.js';
+export { inv8Guests } from './inv8-guests.js';
+export { inv8EntryPass } from './inv8-entry-pass.js';

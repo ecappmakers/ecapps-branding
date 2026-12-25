@@ -128,6 +128,24 @@ export const ILLUSTRATIONS = [
     "product": "pixos",
     "shows": "Photos on a light table, two of them marked as chosen",
     "use": "App pages of PixOS: clients choosing their photos. Not for its landing page."
+  },
+  {
+    "name": "inv8-invitation",
+    "product": "inv8",
+    "shows": "An invitation card with a lotus coming out of its envelope",
+    "use": "Making or sending an invitation, and a list without invitations."
+  },
+  {
+    "name": "inv8-guests",
+    "product": "inv8",
+    "shows": "Two guests entering a hall decorated with drapes and marigolds",
+    "use": "The guest list, replies, and the event page before guests are added."
+  },
+  {
+    "name": "inv8-entry-pass",
+    "product": "inv8",
+    "shows": "A guest in a wheelchair showing an entry pass at the door, and being let in",
+    "use": "Entry passes and checking guests in at the door."
   }
 ] as const satisfies readonly IllustrationInfo[];
 
