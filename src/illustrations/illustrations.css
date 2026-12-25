@@ -24,6 +24,7 @@
 [data-ec-art="masterflow"] { --ec-art-accent: #2e86de; --ec-art-deep: #216fbd; }
 [data-ec-art="inv8"] { --ec-art-accent: #e056fd; --ec-art-deep: #c23fdf; }
 [data-ec-art="pixos"] { --ec-art-accent: #8854d0; --ec-art-deep: #7142b5; }
+[data-ec-art="friends-electricals"] { --ec-art-accent: #f39c12; --ec-art-deep: #e67e22; --ec-art-on: #4a2c0a; }
 
 :is(.dark, .dark-theme, .dark-mode, [data-bs-theme="dark"], [theme="dark"], [theme="carbon"], .bg-slick-carbon) {
   --ec-art-ink: #b8c4d6;
@@ -48,4 +49,5 @@
   &[data-ec-art="masterflow"], [data-ec-art="masterflow"] { --ec-art-accent: #54a0ff; --ec-art-deep: #3d86e0; }
   &[data-ec-art="inv8"], [data-ec-art="inv8"] { --ec-art-accent: #e883fb; --ec-art-deep: #cf63e6; }
   &[data-ec-art="pixos"], [data-ec-art="pixos"] { --ec-art-accent: #a981e6; --ec-art-deep: #9166d2; }
+  &[data-ec-art="friends-electricals"], [data-ec-art="friends-electricals"] { --ec-art-accent: #f5a93a; --ec-art-deep: #e08a2e; --ec-art-on: #3d2408; }
 }

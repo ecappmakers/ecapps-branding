@@ -1,5 +1,5 @@
 export type IllustrationProduct =
-  | 'accounts' | 'devsuite' | 'ecapps' | 'hr' | 'inv8' | 'masterflow' | 'pixos' | 'pos' | 'service-delivery' | 'shlk' | 'store';
+  | 'accounts' | 'devsuite' | 'ecapps' | 'friends-electricals' | 'hr' | 'inv8' | 'masterflow' | 'pixos' | 'pos' | 'service-delivery' | 'shlk' | 'store';
 
 export interface IllustrationInfo {
   /** The file name under illustrations/, without .svg. */

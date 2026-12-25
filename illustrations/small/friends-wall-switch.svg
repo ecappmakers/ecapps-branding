@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" width="96" height="72" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M12 62a36 36 0 0 1 72 0z" fill="var(--ec-art-accent, #f39c12)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M10 62H78M84 62H86" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <rect x="25" y="19" width="43" height="43" rx="4" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M31 25H43.500V40H31z" fill="var(--ec-art-accent, #f39c12)"/><path d="M31 32.500H43.500V40H31z" fill="var(--ec-art-deep, #e67e22)"/>
+  <path d="M31 25H43.500V40H31zM49.500 25H62V40H49.500zM49.500 32.500H62" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <circle cx="46.500" cy="46.500" r="2" fill="var(--ec-art-ink, #334155)"/><circle cx="41" cy="54" r="2" fill="var(--ec-art-ink, #334155)"/><circle cx="52" cy="54" r="2" fill="var(--ec-art-ink, #334155)"/>
+</svg>

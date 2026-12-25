@@ -60,6 +60,10 @@ Skin tones are fixed: `#d09a70`, `#b67a52`, `#8a5636`. Hair is `#3b3340`. Vary t
 
 Only where the scene needs them. About seven heads tall, no face, calm posture, everyday Indian work or campus clothes. Seen from behind where they walk into a place. They never cover what the picture is about: a list, a sign, a parcel. Things in their hands keep a believable size. If a figure looks awkward, draw the scene without it.
 
+## Goods
+
+A picture that stands for a whole group of goods shows one thing, large, standing on the ground line, with nothing around it. Draw the plainest example of the group and give the product's colour to the part you use or connect: the fitting, the lid, the lever. No brand, size or rating on it.
+
 ## The same thing means the same everywhere
 
 The front door with the round window is the way in: open with the light on (welcome), closed with a rope (no access). A letter is something sent to a person. Dotted arcs are a signal, grey when it is lost. A green tick stands only where something is confirmed. A rope across the way means no access, so there is none at an open door. Coins are yellow, whatever the product's colour.
