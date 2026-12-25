@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" width="96" height="72" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M12 62a36 36 0 0 1 72 0z" fill="var(--ec-art-accent, #ff9f43)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M10 62H78M84 62H86" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M70.500 24.500A9.500 9.500 0 0 1 83.500 24.500M65.500 18.500A17 17 0 0 1 88.500 18.500" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="3" stroke-dasharray=".1 5.300"/>
+  <path d="M77 62V33" stroke="var(--ec-art-ink, #334155)" stroke-width="2.500"/><circle cx="77" cy="32" r="2.500" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <g transform="translate(-1 0)">
+  <path d="M15 28V62M53 28V62" stroke="var(--ec-art-ink, #334155)" stroke-width="2.500"/>
+  <path d="M12 47H56V62H12z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <rect x="24" y="31" width="20" height="15" rx="2" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M29.500 38.500l3 3 5.500-6" stroke="var(--ec-art-ok, #10a672)" stroke-width="2.500"/>
+  <path d="M8 16H60V24a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0z" fill="var(--ec-art-paper, #ffffff)"/>
+  <path d="M8 16H18.400V24a5.200 4.500 0 0 1-10.400 0zM28.800 16H39.200V24a5.200 4.500 0 0 1-10.400 0zM49.600 16H60V24a5.200 4.500 0 0 1-10.400 0z" fill="var(--ec-art-accent, #ff9f43)"/>
+  <path d="M8 16H60V24a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0a5.200 4.500 0 0 1-10.400 0z" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  </g>
+</svg>
