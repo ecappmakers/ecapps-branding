@@ -68,6 +68,54 @@ export const ILLUSTRATIONS = [
     "product": "hr",
     "shows": "A woman pinning a new notice to the board",
     "use": "Company notices, also when none has been written yet."
+  },
+  {
+    "name": "masterflow-attendance",
+    "product": "masterflow",
+    "shows": "A class seen from behind, one student raising a hand, the teacher holding the register",
+    "use": "Taking attendance, and a class whose attendance has not been taken today."
+  },
+  {
+    "name": "masterflow-library",
+    "product": "masterflow",
+    "shows": "A library shelf and a student reading beside it",
+    "use": "The library: books, lending, and a catalogue without books."
+  },
+  {
+    "name": "masterflow-hostel",
+    "product": "masterflow",
+    "shows": "A hostel room with the key in its open door, a trunk and a bag outside",
+    "use": "Hostel rooms: giving someone a room, and a hostel without rooms yet."
+  },
+  {
+    "name": "masterflow-bus",
+    "product": "masterflow",
+    "shows": "A campus bus at the stop, a student waiting to get on",
+    "use": "Bus routes, stops and passes."
+  },
+  {
+    "name": "masterflow-canteen",
+    "product": "masterflow",
+    "shows": "A canteen counter with a cook, a pot and a tray of samosas, and a student in front",
+    "use": "The canteen: menu, orders and its counter."
+  },
+  {
+    "name": "masterflow-fees",
+    "product": "masterflow",
+    "shows": "A mother and her daughter at the fees desk, getting a receipt",
+    "use": "Fees: what is due, paying and receipts."
+  },
+  {
+    "name": "masterflow-results",
+    "product": "masterflow",
+    "shows": "Two students at the notice board, finding their line in the results",
+    "use": "Exam results. Not for a failed or withheld result."
+  },
+  {
+    "name": "masterflow-parent-gate",
+    "product": "masterflow",
+    "shows": "A father walking his daughter through the school gate",
+    "use": "Pages for parents, admission, and a parent signing in for the first time."
   }
 ] as const satisfies readonly IllustrationInfo[];
 
