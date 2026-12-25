@@ -116,6 +116,13 @@ export const ILLUSTRATIONS = [
     "product": "shlk",
     "shows": "A visitor walking through a turnstile that counts",
     "use": "Visits of a link, before the first one and where counting is explained."
+  },
+  {
+    "name": "ecapps-street",
+    "product": "ecapps",
+    "wide": true,
+    "shows": "A small shop, a school, a building site and a studio in one street",
+    "use": "The ecapps company site, across the page. Not in lists or cards."
   }
 ] as const satisfies readonly IllustrationInfo[];
 
