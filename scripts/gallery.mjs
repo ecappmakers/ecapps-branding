@@ -1,4 +1,4 @@
-// Builds one page that opens without a server: the pictures in place on real screens, then every picture by product.
+// Builds one page that opens without a server: the tab and home-screen icons, the pictures in place on real screens, then every picture by product.
 // Run: npm run gallery -- <output.html> [folder with Plus Jakarta Sans woff2 files]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -26,8 +26,7 @@ const marks = {
   pos: logo('pos-logo.svg'),
   // the pin of its Android icon
   hr: '<svg viewBox="0 0 70 70" aria-hidden="true"><defs><linearGradient id="gradHr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#gradHr)"/><path transform="translate(-14.500 -14.500) scale(.92)" fill="#fff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.500,-3.500l5.500,5.500l11.500,-11.500l3.500,3.500z"/></svg>',
-  // frontend/public/favicon.svg of MasterFlow, without its soft shadow
-  masterflow: '<svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><linearGradient id="gradMf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4F46E5"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#0F172A"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#gradMf)"/><path d="M32 14L52 24L32 34L12 24z" fill="#fff"/><path d="M20 28.500V38.500C20 44 25.500 48 32 48S44 44 44 38.500V28.500L32 34.500z" fill="#E2E8F0"/><circle cx="32" cy="24" r="3" fill="#F9B934"/><path d="M32 24L48 27V38" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="39" r="2.500" fill="#F59E0B"/><path d="M25 43C27.200 44.300 29.500 45 32 45S36.800 44.300 39 43" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/></svg>',
+  masterflow: read('icons', 'masterflow', 'icon.svg').trim().replace(' xmlns="http://www.w3.org/2000/svg"', ' aria-hidden="true"').replace('id="g"', 'id="gradMf"').replace('url(#g)', 'url(#gradMf)'),
 };
 let copy = 0;
 /** The same tile stands on the page more than once, so each copy gets its own gradient id. */
@@ -74,6 +73,29 @@ const mock = s => `<article class="mock"><h3>${s.title}</h3><div class="sizes">
 <figure class="wide"><figcaption>Desktop</figcaption><div class="fit"><div class="screen desk" data-ec-art="${s.product}" inert>${s.screen(false)}</div></div></figure>
 <figure class="narrow"><figcaption>Phone</figcaption><div class="screen phone" data-ec-art="${s.product}" inert>${s.screen(true)}</div></figure></div></article>`;
 
+/* ---------- Icons: the finished files, as they come out of npm run icons ---------- */
+
+const icons = JSON.parse(read('icons', 'list.json'));
+const file = (...p) => `data:image/${p.at(-1).endsWith('svg') ? 'svg+xml' : 'png'};base64,${fs.readFileSync(path.join(root, ...p)).toString('base64')}`;
+const img = (src, size, kind = '') => `<img src="${src}" width="${size}" height="${size}" alt=""${kind && ` class="${kind}"`}>`;
+const both = body => ['', ' dark'].map(d => `<div class="ground${d}">${body}</div>`).join('');
+const tabs = `<div class="tabs">${icons.map(p => `<span>${img(file('icons', p.product, 'icon-16.png'), 16)}<i>${p.short}</i></span>`).join('')}</div>`;
+const iconCard = p => {
+  const f = name => file('icons', p.product, name);
+  return `<article class="card" id="i-${p.product}"><div class="grounds">${both(`<div class="icons">${img(f('icon-192.png'), 96)}${img(f('icon-maskable-192.png'), 64, 'round')}${img(f('apple-touch-icon.png'), 64, 'phone-cut')}${img(f('icon-32.png'), 32)}${img(f('icon-16.png'), 16)}</div>`)}</div>
+<div class="about"><h3>${escape(p.name)}</h3><code>icons/${p.product}/</code></div></article>`;
+};
+const proposal = (folder, title, text, body) => `<article class="card"><div class="grounds">${both(`<div class="icons">${body}</div>`)}</div><div class="about"><h3>${title}</h3><p>${text}</p><code>${folder}</code></div></article>`;
+const cap = name => file('logos', 'masterflow-proposal', name);
+// An SVG shown as an image can't load a second file, so the logo goes inside it; the page holds it once, as a background
+const studio = 'data:image/svg+xml;base64,' + Buffer.from(read('icons', 'source', 'madhu-manish-studio-small.svg').replace('madhu-manish-studio.png', file('icons', 'source', 'madhu-manish-studio.png'))).toString('base64');
+const iconPart = `<section id="icons"><div class="title"><div><h2>Icons</h2><p>One set for each product, made from the mark it already has. First a row of browser tabs, then each icon: large, cut round as on an Android home screen, with the corners of an iPhone, and in 32 and 16 px.</p></div></div>
+<div class="card strip">${both(tabs)}</div>
+<div class="cards">${icons.map(iconCard).join('\n')}</div>
+<h3 class="next">Not in use: two proposals that need the owner's yes</h3>
+<div class="cards">${proposal('logos/masterflow-proposal/', 'MasterFlow: a cap without the M', 'Plain blue, easier to read when very small. Until then the web and the Android app share the cap of the Android app, above.', `${img(cap('icon-192.png'), 96)}${img(cap('icon-full-192.png'), 64, 'round')}${img(cap('icon-180.png'), 64, 'phone-cut')}${img(cap('icon-32.png'), 32)}${img(cap('icon-16.png'), 16)}`)}
+${proposal('icons/source/madhu-manish-studio-small.svg', 'Studio: only the middle of the logo in browser tabs', 'The words and the person can\'t be made out at 16 px. The full logo stays everywhere else.', [96, 32, 16].map(s => `<i class="studio" style="width:${s}px;height:${s}px"></i>`).join(''))}</div></section>`;
+
 /* ---------- Every picture, by product ---------- */
 
 const groups = [
@@ -89,16 +111,18 @@ const card = p => `<article class="card${p.wide ? ' across' : ''}" id="p-${p.nam
 <div class="about"><h3>${escape(p.shows)}</h3><p>${escape(p.use)}</p><code>${p.name}</code></div></article>`;
 
 const html = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>eCapps illustrations</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>eCapps icons and illustrations</title>
 <style>
 ${font('plus-jakarta-sans-latin-wght-normal.woff2', 'U+0000-00FF,U+2000-206F,U+2212')}
 ${read('src', 'illustrations', 'illustrations.css')}
 ${read('scripts', 'gallery.css')}
+.studio { background: url(${studio}) 0 0 / 100%; }
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">${sprite}</svg>
 <main>
-<header class="top"><h1>eCapps illustrations</h1><p>${list.length} pictures in one style. First how they look on our screens, then every picture on light and dark, with the simpler drawing for small places beside it.</p>
-<nav aria-label="On this page"><a href="#screens">On our screens</a>${groups.map(g => `<a href="#${g.id}">${g.name} <span>${g.pictures.length}</span></a>`).join('')}</nav></header>
+<header class="top"><h1>eCapps icons and illustrations</h1><p>Icons for ${icons.length} products and ${list.length} pictures in one style. First the icons, then how the pictures look on our screens, then every picture on light and dark, with the simpler drawing for small places beside it.</p>
+<nav aria-label="On this page"><a href="#icons">Icons <span>${icons.length}</span></a><a href="#screens">On our screens</a>${groups.map(g => `<a href="#${g.id}">${g.name} <span>${g.pictures.length}</span></a>`).join('')}</nav></header>
+${iconPart}
 <section id="screens"><div class="title"><div><h2>On our screens</h2><p>Examples for this page, not screenshots. Menus and texts follow the apps; grey bars stand where the app fills in its own figures.</p></div>
 <div class="switch" role="group" aria-label="Show the screens in"><button type="button" aria-pressed="true" data-mode="light">Light</button><button type="button" aria-pressed="false" data-mode="dark">Dark</button></div></div>
 ${screens.map(mock).join('\n')}</section>
