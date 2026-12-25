@@ -1,0 +1,51 @@
+/* Colours of the illustrations. Without this file they still show, in the light colours and indigo.
+   Put data-ec-art="hr" (store, pos, ...) on any element around a picture to give it that product's colour. */
+:root {
+  --ec-art-ink: #334155;
+  --ec-art-soft: #94a3b8;
+  --ec-art-paper: #ffffff;
+  --ec-art-shade: #e9eef5;
+  --ec-art-stone: #cbd5e1;
+  --ec-art-leaf: #a9c5b4;
+  --ec-art-sun: #f5b83d;
+  --ec-art-glow: #fdf0d3;
+  --ec-art-ok: #10a672;
+  --ec-art-on: #ffffff;
+  --ec-art-tint: 0.1;
+  --ec-art-accent: #4f46e5;
+  --ec-art-deep: #4338ca;
+}
+
+[data-ec-art="hr"] { --ec-art-accent: #4f46e5; --ec-art-deep: #4338ca; }
+[data-ec-art="ecapps"], [data-ec-art="devsuite"] { --ec-art-accent: #3f6ad8; --ec-art-deep: #3257b8; }
+[data-ec-art="accounts"] { --ec-art-accent: #2a5298; --ec-art-deep: #1e3c72; }
+[data-ec-art="store"], [data-ec-art="shlk"] { --ec-art-accent: #10ac84; --ec-art-deep: #0c8c6b; }
+[data-ec-art="pos"] { --ec-art-accent: #ff9f43; --ec-art-deep: #f0862a; --ec-art-on: #4a2c0a; }
+[data-ec-art="masterflow"] { --ec-art-accent: #2e86de; --ec-art-deep: #216fbd; }
+[data-ec-art="inv8"] { --ec-art-accent: #e056fd; --ec-art-deep: #c23fdf; }
+[data-ec-art="pixos"] { --ec-art-accent: #8854d0; --ec-art-deep: #7142b5; }
+
+:is(.dark, .dark-theme, .dark-mode, [data-bs-theme="dark"], [theme="dark"], [theme="carbon"], .bg-slick-carbon) {
+  --ec-art-ink: #b8c4d6;
+  --ec-art-soft: #7486a0;
+  --ec-art-paper: #334155;
+  --ec-art-shade: #283548;
+  --ec-art-stone: #52627a;
+  --ec-art-leaf: #55796a;
+  --ec-art-sun: #f3c25a;
+  --ec-art-glow: #94783f;
+  --ec-art-ok: #2fb588;
+  --ec-art-tint: 0.16;
+  --ec-art-accent: #818cf8;
+  --ec-art-deep: #6870ea;
+
+  /* on the same element as the dark class, or inside it */
+  &[data-ec-art="hr"], [data-ec-art="hr"] { --ec-art-accent: #818cf8; --ec-art-deep: #6870ea; }
+  &:is([data-ec-art="ecapps"], [data-ec-art="devsuite"]), :is([data-ec-art="ecapps"], [data-ec-art="devsuite"]) { --ec-art-accent: #7396ee; --ec-art-deep: #587cd8; }
+  &[data-ec-art="accounts"], [data-ec-art="accounts"] { --ec-art-accent: #6b90d6; --ec-art-deep: #5277bd; }
+  &:is([data-ec-art="store"], [data-ec-art="shlk"]), :is([data-ec-art="store"], [data-ec-art="shlk"]) { --ec-art-accent: #1dd1a1; --ec-art-deep: #17ad86; --ec-art-on: #053b2d; }
+  &[data-ec-art="pos"], [data-ec-art="pos"] { --ec-art-accent: #ffab5c; --ec-art-deep: #ea9040; --ec-art-on: #3d2408; }
+  &[data-ec-art="masterflow"], [data-ec-art="masterflow"] { --ec-art-accent: #54a0ff; --ec-art-deep: #3d86e0; }
+  &[data-ec-art="inv8"], [data-ec-art="inv8"] { --ec-art-accent: #e883fb; --ec-art-deep: #cf63e6; }
+  &[data-ec-art="pixos"], [data-ec-art="pixos"] { --ec-art-accent: #a981e6; --ec-art-deep: #9166d2; }
+}

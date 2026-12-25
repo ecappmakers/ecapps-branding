@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M192 202A34 34 0 0 1 240 202M169.3 179.3A66 66 0 0 1 262.7 179.3M146.7 156.7A98 98 0 0 1 285.3 156.7" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="7" stroke-dasharray=".1 15"/>
+  <path d="M156 254L144 176M276 254L288 176" stroke="var(--ec-art-ink, #334155)" stroke-width="7"/>
+  <path d="M156 300v-8M276 300v-8" stroke="var(--ec-art-ink, #334155)" stroke-width="7" stroke-linecap="butt"/>
+  <rect x="136" y="250" width="160" height="42" rx="8" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M282 251.25H288a6.75 6.75 0 0 1 6.75 6.75V284a6.75 6.75 0 0 1-6.75 6.75H282z" fill="var(--ec-art-shade, #e9eef5)"/>
+  <circle cx="160" cy="271" r="4" fill="var(--ec-art-accent, #4f46e5)"/>
+  <circle cx="176" cy="271" r="4" fill="var(--ec-art-stone, #cbd5e1)"/>
+  <circle cx="192" cy="271" r="4" fill="var(--ec-art-stone, #cbd5e1)"/>
+  <path d="M368 281H384C408 281 414 240 392 236C370 233 372 270 396 284C408 291 424 296 444 296" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="5"/>
+  <rect x="332" y="270" width="38" height="22" rx="4" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M339 276h7M339 281h7M339 286h7" stroke="var(--ec-art-on, #ffffff)" stroke-width="2"/>
+  <path d="M317 254v-11M308 258l-5-8M326 258l5-8" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="2.5"/>
+</svg>
