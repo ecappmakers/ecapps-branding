@@ -198,19 +198,7 @@ exports.PRODUCT_BRANDING = {
         heroGradient: 'linear-gradient(135deg, #103b70 0%, #1e5ba8 50%, #2e86de 100%)',
         iconClass: 'pe-7s-network',
         portalUrl: 'https://dev.masterflow.cloud',
-        logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradMf" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#2e86de"/>
-          <stop offset="100%" stop-color="#54a0ff"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradMf)"/>
-      <circle cx="25" cy="35" r="7" fill="#ffffff"/>
-      <circle cx="45" cy="25" r="7" fill="#ffffff"/>
-      <circle cx="45" cy="45" r="7" fill="#ffffff"/>
-      <path d="M25 35 L45 25 M25 35 L45 45" stroke="#ffffff" stroke-width="4"/>
-    </svg>`
+        logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="gradMf" gradientUnits="userSpaceOnUse" x1="28.8" y1="18" x2="79.2" y2="90"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d3fbf"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="url(#gradMf)"/><g><path d="M40,74 V57.5 L54,66.5 L68,57.5 V74" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 L29,43 Z" fill="#ffffff" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 Z" fill="#dbe7ff" stroke="#dbe7ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M79,46 V58" stroke="#ffc93c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="79" cy="62" r="3.4" fill="#ffc93c"/></g></svg>`
     },
     'friends-electricals': {
         id: 'friends-electricals',
