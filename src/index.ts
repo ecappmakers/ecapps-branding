@@ -29,16 +29,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6610f2 100%)',
     iconClass: 'pe-7s-tools',
     portalUrl: 'https://devsuite.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradDevSuite" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#3f6ad8"/>
-          <stop offset="100%" stop-color="#6610f2"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradDevSuite)"/>
-      <path d="M22 28 L34 40 L22 52 M42 52 H54" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-devsuite" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3f6ad8"/><stop offset="100%" stop-color="#6610f2"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-devsuite)"/><g transform="translate(35 35) scale(1.45) translate(-42 -50)"><path d="M28 40 L38 50 L28 60 M44 60 H56" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>`
   },
 
   pixos: {
@@ -52,17 +43,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #2c1654 0%, #4b238c 50%, #8854d0 100%)',
     iconClass: 'pe-7s-photo',
     portalUrl: 'https://dev.pixos.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradPixos" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#8854d0"/>
-          <stop offset="100%" stop-color="#a55eea"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradPixos)"/>
-      <circle cx="35" cy="35" r="16" stroke="#ffffff" stroke-width="5" fill="none"/>
-      <circle cx="43" cy="27" r="3" fill="#ffffff"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="grad-pixos" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#d97706"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#grad-pixos)"/><g><rect x="9" y="9" width="14" height="14" rx="2" fill="#09090b" transform="rotate(45 16 16)"/></g></svg>`
   },
 
   inv8: {
@@ -76,16 +57,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #440a67 0%, #8c1d8c 50%, #e056fd 100%)',
     iconClass: 'pe-7s-ticket',
     portalUrl: 'https://dev.inv8.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradInv8" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#e056fd"/>
-          <stop offset="100%" stop-color="#ff7979"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradInv8)"/>
-      <path d="M26 22 H44 M35 22 V48 M24 48 H46" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-inv8" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e056fd"/><stop offset="100%" stop-color="#ff7979"/></linearGradient></defs><circle cx="35" cy="35" r="35" fill="url(#grad-inv8)"/><g transform="translate(35 35) scale(1.08) translate(-50 -50)"><path d="M42 32 H58 M50 32 V68 M38 68 H62" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/></g></svg>`
   },
 
   pos: {
@@ -99,17 +71,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #803000 0%, #c44500 50%, #ff9f43 100%)',
     iconClass: 'pe-7s-shopbag',
     portalUrl: 'https://pos.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradPos" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ff9f43"/>
-          <stop offset="100%" stop-color="#ee5253"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradPos)"/>
-      <rect x="20" y="24" width="30" height="22" rx="4" stroke="#ffffff" stroke-width="4" fill="none"/>
-      <path d="M26 46 H44 M35 46 V54" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-pos" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff9f43"/><stop offset="100%" stop-color="#ee5253"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-pos)"/><g transform="translate(35 35) scale(1.2) translate(-45 -50)"><rect x="28" y="32" width="34" height="24" rx="4" stroke="#ffffff" stroke-width="4" fill="none"/><path d="M35 56 H55 M45 56 V68" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g></svg>`
   },
 
   store: {
@@ -123,17 +85,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #054030 0%, #0a7358 50%, #10ac84 100%)',
     iconClass: 'pe-7s-cart',
     portalUrl: 'https://store.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradStore" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#10ac84"/>
-          <stop offset="100%" stop-color="#1dd1a1"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradStore)"/>
-      <path d="M22 30 H48 L44 50 H26 Z" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round"/>
-      <path d="M29 30 V25 C29 21 32 18 35 18 C38 18 41 21 41 25 V30" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-store" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#10ac84"/><stop offset="100%" stop-color="#1dd1a1"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-store)"/><g transform="translate(35 35) scale(1.18) translate(-45 -45.5)"><path d="M30 40 H60 L55 65 H35 Z" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M38 40 V34 C38 30 42 26 45 26 C48 26 52 30 52 34 V40" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg>`
   },
 
   shlk: {
@@ -147,17 +99,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #063d30 0%, #0a6952 50%, #10ac84 100%)',
     iconClass: 'pe-7s-link',
     portalUrl: 'https://dev.shlk.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradShlk" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#10ac84"/>
-          <stop offset="100%" stop-color="#00d2d3"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradShlk)"/>
-      <path d="M28 35 C28 29 33 24 39 24 H44 C50 24 55 29 55 35 C55 41 50 46 44 46 H41" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
-      <path d="M42 35 C42 41 37 46 31 46 H26 C20 46 15 41 15 35 C15 29 20 24 26 24 H29" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-shlk" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#10ac84"/><stop offset="100%" stop-color="#00d2d3"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-shlk)"/><g transform="translate(35 35) scale(1.18) translate(-35 -35)"><path d="M28 35 C28 29 33 24 39 24 H44 C50 24 55 29 55 35 C55 41 50 46 44 46 H41" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M42 35 C42 41 37 46 31 46 H26 C20 46 15 41 15 35 C15 29 20 24 26 24 H29" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/></g></svg>`
   },
 
   hr: {
@@ -171,16 +113,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #1e1b4b 0%, #4338ca 60%, #6366f1 100%)',
     iconClass: 'pe-7s-users',
     portalUrl: 'https://hr.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradHr" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#6366f1"/>
-          <stop offset="100%" stop-color="#4338ca"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradHr)"/>
-      <path transform="translate(-17.5 -17.5) scale(.972)" fill="#ffffff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.5,-3.5l5.5,5.5l11.5,-11.5l3.5,3.5z"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="grad-hr" gradientUnits="userSpaceOnUse" x1="28.8" y1="18" x2="79.2" y2="90"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="url(#grad-hr)"/><g><path fill="#ffffff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.5,-3.5l5.5,5.5l11.5,-11.5l3.5,3.5z"/></g></svg>`
   },
   'service-delivery': {
     id: 'service-delivery',
@@ -193,16 +126,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #1b2440 0%, #3d4f8a 60%, #6c7fc4 100%)',
     iconClass: 'pe-7s-server',
     portalUrl: 'https://sd.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradSd" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#6c7fc4"/>
-          <stop offset="100%" stop-color="#3d4f8a"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradSd)"/>
-      <path d="M35 48 V22 M25 32 L35 22 L45 32 M20 52 H50" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-service-delivery" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6c7fc4"/><stop offset="100%" stop-color="#3d4f8a"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-service-delivery)"/><g transform="translate(35 35) scale(1.28) translate(-35 -37)"><path d="M35 48 V22 M25 32 L35 22 L45 32 M20 52 H50" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>`
   },
   masterflow: {
     id: 'masterflow',
@@ -215,7 +139,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #103b70 0%, #1e5ba8 50%, #2e86de 100%)',
     iconClass: 'pe-7s-network',
     portalUrl: 'https://dev.masterflow.cloud',
-    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="gradMf" gradientUnits="userSpaceOnUse" x1="28.8" y1="18" x2="79.2" y2="90"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d3fbf"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="url(#gradMf)"/><g><path d="M40,74 V57.5 L54,66.5 L68,57.5 V74" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 L29,43 Z" fill="#ffffff" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 Z" fill="#dbe7ff" stroke="#dbe7ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M79,46 V58" stroke="#ffc93c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="79" cy="62" r="3.4" fill="#ffc93c"/></g></svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72"><defs><linearGradient id="grad-masterflow" gradientUnits="userSpaceOnUse" x1="28.8" y1="18" x2="79.2" y2="90"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d3fbf"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="url(#grad-masterflow)"/><g><path d="M40,74 V57.5 L54,66.5 L68,57.5 V74" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 L29,43 Z" fill="#ffffff" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M54,32 L79,43 L54,54 Z" fill="#dbe7ff" stroke="#dbe7ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M79,46 V58" stroke="#ffc93c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="79" cy="62" r="3.4" fill="#ffc93c"/></g></svg>`
   },
 
   'friends-electricals': {
@@ -252,18 +176,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     heroGradient: 'linear-gradient(135deg, #0d1b2a 0%, #1e3c72 50%, #2a5298 100%)',
     iconClass: 'pe-7s-shield',
     portalUrl: 'https://accounts.dev.ecapps.in',
-    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
-      <defs>
-        <linearGradient id="gradAccounts" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#1e3c72"/>
-          <stop offset="100%" stop-color="#2a5298"/>
-        </linearGradient>
-      </defs>
-      <rect width="70" height="70" rx="16" fill="url(#gradAccounts)"/>
-      <path d="M35 18 L48 24 V36 C48 45 35 52 35 52 C35 52 22 45 22 36 V24 Z" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round"/>
-      <circle cx="35" cy="31" r="4" fill="#ffffff"/>
-      <path d="M35 35 V41" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-    </svg>`
+    logoSvg: `<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70"><defs><linearGradient id="grad-accounts" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1e3c72"/><stop offset="100%" stop-color="#2a5298"/></linearGradient></defs><rect width="70" height="70" rx="16" fill="url(#grad-accounts)"/><g transform="translate(35 35) scale(1.18) translate(-45 -48.5)"><path d="M45 28 L60 34 V48 C60 58 45 68 45 68 C45 68 30 58 30 48 V34 Z" stroke="#ffffff" stroke-width="4" fill="none" stroke-linejoin="round"/><circle cx="45" cy="44" r="5" fill="#ffffff"/><path d="M45 49 V56" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g></svg>`
   },
 
   ecapps: {
