@@ -34,7 +34,7 @@ const camel = name => name.replace(/-(\w)/g, (_, c) => c.toUpperCase());
 const note = '// Made by scripts/illustrations.mjs. Change the SVG or list.json, not this file.\n';
 const files = {};
 for (const p of list) {
-  const svg = read(path.join(art, p.name + '.svg'), p.name, '0 0 480 360', lightOf(p.product));
+  const svg = read(path.join(art, p.name + '.svg'), p.name, p.wide ? '0 0 960 360' : '0 0 480 360', lightOf(p.product));
   const small = read(path.join(art, 'small', p.name + '.svg'), p.name + '-small', '0 0 96 72', lightOf(p.product));
   files[p.name + '.ts'] = `${note}import type { Illustration } from './types.js';\n\nexport const ${camel(p.name)}: Illustration = {\n`
     + Object.entries(p).map(([k, v]) => `  ${k}: ${JSON.stringify(v)},\n`).join('') + `  svg: \`${svg}\`,\n  small: \`${small}\`,\n};\n`;

@@ -25,6 +25,16 @@ The look is an architect's elevation: things seen straight from the front, stand
 
 Line ends and joins are round. Leave at least 40 px of empty space above the scene in the large size. The small one is a new drawing with the one or two main objects, not the large one shrunk.
 
+### Wide
+
+For a scene that runs across a page, such as the street on the company site. Mark it `"wide": true` in `list.json`.
+
+- viewBox `0 0 960 360`, used from about 320 px wide. Outline, inner lines and corners as in the large size.
+- Ground line y = 300, from 24 to 934, then a short dash 942 to 950. Leave at least 40 px of empty space above.
+- Half circle: centre 480,300, radius 230. One, not one per building.
+- Still one idea: one street, not four pictures side by side. Two people at most, about 70 px tall.
+- The small drawing stays 4:3 and shows the two or three plainest things of the scene.
+
 ## Depth
 
 Light comes from the left. Depth is shown by overlap and by one darker strip or side on the right (`shade` on white things, `deep` on coloured ones). No gradients, no shadows, no perspective, except door leaves and flaps that open towards you.
