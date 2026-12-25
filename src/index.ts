@@ -44,7 +44,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
   pixos: {
     id: 'pixos',
     name: 'PixOS',
-    shortName: 'Pixos',
+    shortName: 'PixOS',
     tagline: 'Photo galleries for clients',
     description: 'Share photo galleries with your clients.',
     brandColor: '#8854d0',
@@ -92,7 +92,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     id: 'pos',
     name: 'eCapps POS',
     shortName: 'POS',
-    tagline: 'The till for your shop',
+    tagline: 'The billing counter for your shop',
     description: 'Billing at the counter, with stock shared with your online store.',
     brandColor: '#ff9f43',
     accentColor: '#ee5253',
@@ -117,7 +117,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     name: 'eCapps Store',
     shortName: 'Store',
     tagline: 'Sell online',
-    description: 'Sell online, with stock shared with the till.',
+    description: 'Sell online, with stock shared with the counter.',
     brandColor: '#10ac84',
     accentColor: '#1dd1a1',
     heroGradient: 'linear-gradient(135deg, #054030 0%, #0a7358 50%, #10ac84 100%)',
@@ -139,7 +139,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
   shlk: {
     id: 'shlk',
     name: 'SHLK',
-    shortName: 'ShortLink',
+    shortName: 'SHLK',
     tagline: 'Short links and QR codes',
     description: 'Short links and QR codes.',
     brandColor: '#10ac84',
@@ -160,6 +160,50 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
     </svg>`
   },
 
+  hr: {
+    id: 'hr',
+    name: 'eCapps HR',
+    shortName: 'HR',
+    tagline: 'Attendance, expenses and payroll',
+    description: 'Attendance, expenses and payroll for your staff.',
+    brandColor: '#4338ca',
+    accentColor: '#6366f1',
+    heroGradient: 'linear-gradient(135deg, #1e1b4b 0%, #4338ca 60%, #6366f1 100%)',
+    iconClass: 'pe-7s-users',
+    portalUrl: 'https://hr.dev.ecapps.in',
+    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
+      <defs>
+        <linearGradient id="gradHr" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6366f1"/>
+          <stop offset="100%" stop-color="#4338ca"/>
+        </linearGradient>
+      </defs>
+      <rect width="70" height="70" rx="16" fill="url(#gradHr)"/>
+      <path transform="translate(-17.5 -17.5) scale(.972)" fill="#ffffff" fill-rule="evenodd" d="M54,28c-11,0 -20,9 -20,20c0,14 20,33 20,33s20,-19 20,-33c0,-11 -9,-20 -20,-20zM51,58l-9,-9l3.5,-3.5l5.5,5.5l11.5,-11.5l3.5,3.5z"/>
+    </svg>`
+  },
+  'service-delivery': {
+    id: 'service-delivery',
+    name: 'Service Delivery',
+    shortName: 'Service Delivery',
+    tagline: 'Deploy and watch your apps and servers',
+    description: 'Deploy and watch your apps and servers.',
+    brandColor: '#3d4f8a',
+    accentColor: '#6c7fc4',
+    heroGradient: 'linear-gradient(135deg, #1b2440 0%, #3d4f8a 60%, #6c7fc4 100%)',
+    iconClass: 'pe-7s-server',
+    portalUrl: 'https://sd.dev.ecapps.in',
+    logoSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" width="48" height="48">
+      <defs>
+        <linearGradient id="gradSd" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6c7fc4"/>
+          <stop offset="100%" stop-color="#3d4f8a"/>
+        </linearGradient>
+      </defs>
+      <rect width="70" height="70" rx="16" fill="url(#gradSd)"/>
+      <path d="M35 48 V22 M25 32 L35 22 L45 32 M20 52 H50" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>`
+  },
   masterflow: {
     id: 'masterflow',
     name: 'MasterFlow',
@@ -237,7 +281,7 @@ export const PRODUCT_BRANDING: Record<string, ProductBranding> = {
   ecapps: {
     id: 'ecapps',
     name: 'eCapps',
-    shortName: 'EC Apps',
+    shortName: 'eCapps',
     tagline: 'Software for shops, schools and studios',
     description: 'Software for shops, schools and studios.',
     brandColor: '#3f6ad8',
