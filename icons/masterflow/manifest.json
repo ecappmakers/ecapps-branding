@@ -1,6 +1,8 @@
 {
   "name": "MasterFlow",
   "short_name": "MasterFlow",
+  "description": "Admissions, attendance and exams for schools and colleges.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

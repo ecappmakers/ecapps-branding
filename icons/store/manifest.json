@@ -1,6 +1,8 @@
 {
   "name": "eCapps Store",
   "short_name": "Store",
+  "description": "Sell online, with stock shared with the counter.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

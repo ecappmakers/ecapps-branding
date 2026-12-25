@@ -1,6 +1,8 @@
 {
   "name": "PixOS",
   "short_name": "PixOS",
+  "description": "Share photo galleries with your clients.",
+  "lang": "en-IN",
   "id": "/studio",
   "start_url": "/studio",
   "display": "standalone",

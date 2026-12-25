@@ -24,3 +24,13 @@ import { nothingHereYet } from '@ecappmakers/branding/src/illustrations';
 ```
 
 Use this path, with `/src/`: the apps' Dockerfiles copy only `src`. Load `src/illustrations/illustrations.css` once for dark mode and product colours, and put `data-ec-art="store"` around a picture to colour it for a product. An app only gets the pictures it imports. The main entry doesn't contain them.
+
+---
+
+## Tab and home-screen icons
+
+One folder per product in `icons/`, ready to copy: `icon.svg` for the tab, `favicon.ico`, PNGs in 16, 32, 48, 192 and 512 px, `apple-touch-icon.png` (180 px), two maskable icons for Android's home screen, `manifest.json` and the lines for the page head in `head.html`. POS also has `windows.ico`.
+
+They show the marks the products already have. The drawings are in `icons/source/`; names, colours and start pages are in `icons/list.json`. After a change there run `npm run icons`. It uses the Edge or Chrome of the PC and no package, and it stops if a mark would be cut off on a round home-screen icon. Commit what it makes.
+
+Friends Electricals and the studio have only a bitmap logo, so they have no `icon.svg`; their tab uses the 32 px PNG.

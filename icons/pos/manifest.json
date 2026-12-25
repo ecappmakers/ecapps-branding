@@ -1,6 +1,8 @@
 {
   "name": "eCapps POS",
   "short_name": "POS",
+  "description": "Billing at the counter, with stock shared with your online store.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

@@ -1,11 +1,13 @@
 {
   "name": "EC App Makers",
   "short_name": "EC App Makers",
+  "description": "Software for shops, schools and studios.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
-  "display": "browser",
+  "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "theme_color": "#3f6ad8",
   "icons": [
     {
       "src": "icon-192.png",

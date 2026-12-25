@@ -1,6 +1,8 @@
 {
   "name": "eCapps HR",
   "short_name": "HR",
+  "description": "Attendance, expenses and payroll for your staff.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

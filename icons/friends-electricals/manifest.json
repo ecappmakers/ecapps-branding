@@ -1,6 +1,8 @@
 {
   "name": "Friends Electricals & Plumbing",
   "short_name": "Friends Electricals",
+  "description": "Electrical supplies.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "browser",

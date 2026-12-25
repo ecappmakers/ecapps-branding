@@ -1,6 +1,8 @@
 {
   "name": "Inv8",
   "short_name": "Inv8",
+  "description": "Invitations, guest replies and check-in at the door.",
+  "lang": "en-IN",
   "id": "/companies",
   "start_url": "/companies",
   "display": "standalone",

@@ -1,6 +1,8 @@
 {
   "name": "eCapps Accounts",
   "short_name": "Accounts",
+  "description": "One account for every eCapps app.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "browser",

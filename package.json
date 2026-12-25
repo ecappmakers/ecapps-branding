@@ -27,6 +27,7 @@
     "./illustrations/illustrations.css": "./src/illustrations/illustrations.css",
     "./illustrations/*": "./illustrations/*",
     "./logos/*": "./logos/*",
+    "./icons/*": "./icons/*",
     "./tokens/*": "./tokens/*"
   },
   "scripts": {

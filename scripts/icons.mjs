@@ -118,7 +118,7 @@ for (const p of list) {
   if (p.windows) files['windows.ico'] = ico([16, 32, 48, 256].map(s => all[`icon-${s}.png`]));
   if (!p.bitmap) files['icon.svg'] = read(p.product).replace(/\s*<!--[\s\S]*?-->/g, '').replace(/\n\s*/g, '') + '\n';
   files['manifest.json'] = JSON.stringify({
-    name: p.name, short_name: p.short, id: p.start, start_url: p.start, ...(p.scope && { scope: p.scope }), display: p.display, background_color: '#ffffff', ...(p.theme && { theme_color: p.theme }),
+    name: p.name, short_name: p.short, ...(p.description && { description: p.description }), lang: 'en-IN', id: p.start, start_url: p.start, ...(p.scope && { scope: p.scope }), display: p.display, background_color: '#ffffff', ...(p.theme && { theme_color: p.theme }),
     icons: ['icon', 'icon-maskable'].flatMap(n => [192, 512].map(s => ({ src: `${n}-${s}.png`, sizes: `${s}x${s}`, type: 'image/png', purpose: n === 'icon' ? 'any' : 'maskable' }))),
   }, null, 2) + '\n';
   files['head.html'] = [

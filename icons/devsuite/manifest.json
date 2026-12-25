@@ -1,6 +1,8 @@
 {
   "name": "DevSuite",
   "short_name": "DevSuite",
+  "description": "Tools for developers, in the browser.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

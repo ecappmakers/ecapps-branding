@@ -1,6 +1,8 @@
 {
   "name": "eCapps Service Delivery",
   "short_name": "Delivery",
+  "description": "Deploy and watch your apps and servers.",
+  "lang": "en-IN",
   "id": "/",
   "start_url": "/",
   "display": "standalone",

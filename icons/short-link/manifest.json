@@ -1,6 +1,8 @@
 {
   "name": "SHLK",
   "short_name": "SHLK",
+  "description": "Short links and QR codes.",
+  "lang": "en-IN",
   "id": "/dashboard",
   "start_url": "/dashboard",
   "scope": "/dashboard",
