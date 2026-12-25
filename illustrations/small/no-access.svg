@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" width="96" height="72" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M12 62a36 36 0 0 1 72 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M10 62H78M84 62H86" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M32 62V27a16 16 0 0 1 32 0V62z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M36 26a12 12 0 0 1 24 0z" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M36 30H60V62H36z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M48 30V62" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M22 46C30 56 66 56 74 46" stroke="var(--ec-art-ink, #334155)" stroke-width="5.5"/>
+  <path d="M22 46C30 56 66 56 74 46" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="2.5"/>
+  <path d="M22 44V62M74 44V62" stroke="var(--ec-art-ink, #334155)" stroke-width="3"/>
+  <circle cx="22" cy="42" r="3" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/><circle cx="74" cy="42" r="3" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <circle cx="48" cy="50" r="8.5" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M44 50H52" stroke="var(--ec-art-on, #ffffff)" stroke-width="3"/>
+</svg>

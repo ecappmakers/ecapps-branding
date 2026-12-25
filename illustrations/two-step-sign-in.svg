@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M100 88H236V300H100z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M90 76H246V88H90z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M114 102H222V292H114z" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M210 103.250H220.750V292H210z" fill="var(--ec-art-deep, #4338ca)"/>
+  <path d="M128 118H172V190H128zM128 208H172V276H128z" stroke="var(--ec-art-on, #ffffff)" stroke-width="2" stroke-opacity=".55"/>
+  <path d="M92 292H244V300H92z" fill="var(--ec-art-shade, #e9eef5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="183" y="164" width="28" height="68" rx="6" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M191 175v.1M197 175v.1M203 175v.1M191 183v.1M197 183v.1M203 183v.1M191 191v.1M197 191v.1M203 191v.1" stroke="var(--ec-art-ink, #334155)" stroke-width="3"/>
+  <path d="M197 214H164" stroke="var(--ec-art-ink, #334155)" stroke-width="8"/>
+  <path d="M197 214H164" stroke="var(--ec-art-stone, #cbd5e1)" stroke-width="3.5"/>
+  <circle cx="197" cy="214" r="6" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M250 176A30 30 0 0 0 250 208M264 164A50 50 0 0 0 264 220" stroke="var(--ec-art-accent, #4f46e5)" stroke-width="5" stroke-dasharray=".1 9.8"/>
+  <g transform="translate(6 0) rotate(7 330 180)">
+  <path d="M362 178C392 190 400 214 394 244C390 262 385 270 385 284V312H325V286C312 272 300 262 298 240z" fill="#d09a70" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="286" y="92" width="88" height="172" rx="12" fill="var(--ec-art-ink, #334155)"/>
+  <rect x="292" y="98" width="76" height="160" rx="7" fill="var(--ec-art-paper, #ffffff)"/>
+  <path d="M330 114L355 122V143C355 162 344 173 330 180C316 173 305 162 305 143V122z" fill="var(--ec-art-accent, #4f46e5)"/>
+  <path d="M319 145.500l8 8 15-17" stroke="var(--ec-art-on, #ffffff)" stroke-width="4.5"/>
+  <path d="M308 200H338M308 212H330" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="4"/>
+  <path d="M290 188h-6a8 8 0 0 0 0 16h6M290 206h-7a8 8 0 0 0 0 16h7M290 224h-6a8 8 0 0 0 0 16h6" fill="#d09a70" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M391 240C386 220 378 206 369 194C360 183 347 189 352 201C357 213 367 220 375 230" fill="#d09a70" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  </g>
+  <path d="M309 302L377 310L375 324L372 348H306L304 316z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M304.5 317L374.5 325" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+</svg>

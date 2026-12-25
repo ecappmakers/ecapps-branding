@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M80 300a160 160 0 0 1 320 0z" fill="var(--ec-art-accent, #4f46e5)" fill-opacity="var(--ec-art-tint, .1)"/>
+  <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M338 140L312 300M338 140L364 300M333 170H343M328.3 200H347.700M323.3 230H352.700M318.3 262H357.700M333 170L347.7 200M343 170L328.3 200M328.3 200L352.7 230M347.7 200L323.3 230M323.3 230L357.7 262M352.7 230L318.3 262M318.3 262L364 300M357.7 262L312 300" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M338 140V122" stroke="var(--ec-art-ink, #334155)" stroke-width="4"/>
+  <circle cx="338" cy="116" r="7" fill="var(--ec-art-stone, #cbd5e1)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M314 98A30 30 0 0 0 314 134M362 98A30 30 0 0 1 362 134M298 84A52 52 0 0 0 298 148M378 84A52 52 0 0 1 378 148" stroke="var(--ec-art-soft, #94a3b8)" stroke-width="6" stroke-dasharray=".1 11.5"/>
+  <path d="M132 134C132 106 152 92 176 92S220 106 220 134z" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M132 148H220V288H132z" fill="var(--ec-art-accent, #4f46e5)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M206 149H218.750V287H206z" fill="var(--ec-art-deep, #4338ca)"/>
+  <path d="M122 134H230V148H122zM122 286H230V300H122z" fill="var(--ec-art-deep, #4338ca)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <rect x="148" y="164" width="56" height="10" rx="3" fill="var(--ec-art-ink, #334155)"/>
+  <g transform="rotate(-5 176 170)">
+  <path d="M151 170H201V206H151z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M151 206L172 188M201 206L180 188" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M151 172L176 192L201 172" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  </g>
+  <circle cx="174" cy="246" r="20" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M174 234V246L183 251" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+</svg>
