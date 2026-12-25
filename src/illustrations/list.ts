@@ -343,7 +343,7 @@ export const ILLUSTRATIONS = [
   {
     "name": "friends-wire-coil",
     "product": "friends-electricals",
-    "shows": "A coil of wire with its end lying free",
+    "shows": "A tied coil of wire with a bare copper end",
     "use": "The group wires-and-cables: on its card, at the top of its page, and small for an item of this group without a photo."
   },
   {

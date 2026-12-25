@@ -2,7 +2,8 @@
   <path d="M12 62a36 36 0 0 1 72 0z" fill="var(--ec-art-accent, #f39c12)" fill-opacity="var(--ec-art-tint, .1)"/>
   <path d="M10 62H78M84 62H86" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M44 17a22.500 22.500 0 0 1 0 45a22.500 22.500 0 0 1 0-45zM44 28a11.500 11.500 0 0 0 0 23a11.500 11.500 0 0 0 0-23z" fill-rule="evenodd" fill="var(--ec-art-accent, #f39c12)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
-  <path d="M27 39.500a17 17 0 1 0 34 0a17 17 0 1 0-34 0" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M28.75 39.5a15.25 15.25 0 1 0 30.5 0a15.25 15.25 0 1 0-30.5 0M25 39.5a19 19 0 1 0 38 0a19 19 0 1 0-38 0" stroke="var(--ec-art-ink, #334155)" stroke-width="1.25"/>
+  <path d="M81 48L76.500 40M81 48L82 39.500" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
   <path d="M62 60H71C80 60 83 55 81 48" stroke="var(--ec-art-ink, #334155)" stroke-width="4.5"/><path d="M60 60H71C80 60 83 55 81 48" stroke="var(--ec-art-accent, #f39c12)" stroke-width="1.8"/>
-  <path d="M41 15H47V30H41zM22.500 46.500L35.500 39L38.500 44.200L25.500 51.700zM65.500 46.500L52.500 39L49.500 44.200L62.500 51.700z" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2"/>
+  <path d="M49.6 30.6L56.7 19.1l3.8 -1.4M33.9 36.6L20.9 32.9l-2.4 -3.2" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
 </svg>

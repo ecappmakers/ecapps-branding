@@ -3,12 +3,10 @@
   <path d="M56 300H400M412 300H424" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
   <path d="M216 105a97 97 0 0 1 0 194a97 97 0 0 1 0-194zM216 150a52 52 0 0 0 0 104a52 52 0 0 0 0-104z" fill-rule="evenodd" fill="var(--ec-art-accent, #f39c12)"/>
   <path d="M216 105a97 97 0 0 1 0 194a120 120 0 0 0 25-52a52 52 0 0 0 0-90a120 120 0 0 0-25-52z" fill="var(--ec-art-deep, #e67e22)"/>
-  <path d="M130 202a86 86 0 1 0 172 0a86 86 0 1 0-172 0M141 202a75 75 0 1 0 150 0a75 75 0 1 0-150 0M152 202a64 64 0 1 0 128 0a64 64 0 1 0-128 0" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
+  <path d="M155 202a61 61 0 1 0 122 0a61 61 0 1 0-122 0M146 202a70 70 0 1 0 140 0a70 70 0 1 0-140 0M137 202a79 79 0 1 0 158 0a79 79 0 1 0-158 0M128 202a88 88 0 1 0 176 0a88 88 0 1 0-176 0" stroke="var(--ec-art-ink, #334155)" stroke-width="1.5"/>
   <path d="M216 105a97 97 0 0 1 0 194a97 97 0 0 1 0-194zM216 150a52 52 0 0 0 0 104a52 52 0 0 0 0-104z" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/>
+  <path d="M388 246L374 214M388 246L383 210M388 246L392 211" stroke="var(--ec-art-ink, #334155)" stroke-width="5.5"/><path d="M388 246L374 214M388 246L383 210M388 246L392 211" stroke="var(--ec-art-sun, #f5b83d)" stroke-width="2.5"/>
   <path d="M216 294H336C380 294 396 274 388 246" stroke="var(--ec-art-ink, #334155)" stroke-width="11"/>
   <path d="M216 294H336C380 294 396 274 388 246" stroke="var(--ec-art-accent, #f39c12)" stroke-width="6"/>
-  <path d="M386 240L382 226" stroke="var(--ec-art-ink, #334155)" stroke-width="8"/><path d="M386 240L382 226" stroke="var(--ec-art-sun, #f5b83d)" stroke-width="3.5"/>
-  <g transform="rotate(0 216 202)"><rect x="206" y="101" width="20" height="53" rx="4" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/></g>
-  <g transform="rotate(120 216 202)"><rect x="206" y="101" width="20" height="53" rx="4" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/></g>
-  <g transform="rotate(240 216 202)"><rect x="206" y="101" width="20" height="53" rx="4" fill="var(--ec-art-paper, #ffffff)" stroke="var(--ec-art-ink, #334155)" stroke-width="2.5"/></g>
+  <path d="M241.4 161.3L269.5 116.3l15 -5.5M230.8 247.7L247.2 298.1M169.9 188.8L118.9 174.2l-9.4 -12.9" stroke="var(--ec-art-ink, #334155)" stroke-width="6"/>
 </svg>
