@@ -8,3 +8,8 @@ export { welcome } from './welcome.js';
 export { posUpiPayment } from './pos-upi-payment.js';
 export { hrCheckInSite } from './hr-check-in-site.js';
 export { masterflowCampus } from './masterflow-campus.js';
+export { hrLeave } from './hr-leave.js';
+export { hrPayDay } from './hr-pay-day.js';
+export { hrExpenseReceipt } from './hr-expense-receipt.js';
+export { hrTeamSites } from './hr-team-sites.js';
+export { hrNoticeBoard } from './hr-notice-board.js';
