@@ -68,6 +68,36 @@ export const ILLUSTRATIONS = [
     "product": "store",
     "shows": "A customer putting a letter into the shop's letter box",
     "use": "The enquiries page, before the first one arrives and where it is explained."
+  },
+  {
+    "name": "pos-first-bill",
+    "product": "pos",
+    "shows": "A shopkeeper at the counter holding out a bill",
+    "use": "The counter before the first sale, and an empty list of bills."
+  },
+  {
+    "name": "pos-goods-back",
+    "product": "pos",
+    "shows": "A box going from a shopping bag back to its place on the shelf",
+    "use": "Returns: taking goods back, or no returns yet."
+  },
+  {
+    "name": "pos-cash-count",
+    "product": "pos",
+    "shows": "A cash box and stacks of coins under a lamp, with the shutter down",
+    "use": "Closing the day and counting the cash."
+  },
+  {
+    "name": "pos-receipt-printer",
+    "product": "pos",
+    "shows": "A receipt printer with a bill coming out",
+    "use": "Connecting or choosing a receipt printer, or no printer found."
+  },
+  {
+    "name": "pos-no-internet",
+    "product": "pos",
+    "shows": "A market stall that goes on selling beside a mast without signal",
+    "use": "Selling while the counter is offline, where that works. For a page that can't load, use no-internet."
   }
 ] as const satisfies readonly IllustrationInfo[];
 

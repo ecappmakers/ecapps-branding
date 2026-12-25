@@ -13,3 +13,8 @@ export { storeOnlineShop } from './store-online-shop.js';
 export { storeParcelDoor } from './store-parcel-door.js';
 export { storeStockCount } from './store-stock-count.js';
 export { storeEnquiry } from './store-enquiry.js';
+export { posFirstBill } from './pos-first-bill.js';
+export { posGoodsBack } from './pos-goods-back.js';
+export { posCashCount } from './pos-cash-count.js';
+export { posReceiptPrinter } from './pos-receipt-printer.js';
+export { posNoInternet } from './pos-no-internet.js';
