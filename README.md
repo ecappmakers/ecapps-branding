@@ -14,9 +14,11 @@
 
 ---
 
-## MasterFlow: one blue, one cap (proposal, not in the apps yet)
+## MasterFlow: one blue, one cap (not in the apps yet)
 
-`tokens/branding_tokens.json` has `masterflow.one_blue`: `color` on light pages, `dark_color` on dark ones, each with the text colour that goes on it. `logos/masterflow/` has the cap: `icon` from 48 px, `icon-small` at 16 and 32 px, `icon-full` where the system cuts the shape (iPhone, Android), `icon-one-colour` for one colour only, the PNGs, `favicon.ico`, and the three Android launcher files. The older MasterFlow colours stay until the apps have changed over.
+`tokens/branding_tokens.json` has `masterflow.one_blue`: `color` on light pages, `dark_color` on dark ones, each with the text colour that goes on it. The older MasterFlow colours stay until the apps have changed over. The cap is the one of its Android app; the website takes the same one from `icons/masterflow/`.
+
+`logos/masterflow-proposal/` holds a redrawn cap without the M for web and Android. It is not in use and needs the owner's yes.
 
 ---
 
@@ -40,3 +42,5 @@ One folder per product in `icons/`, ready to copy: `icon.svg` for the tab, `favi
 They show the marks the products already have. The drawings are in `icons/source/`; names, colours and start pages are in `icons/list.json`. After a change there run `npm run icons`. It uses the Edge or Chrome of the PC and no package, and it stops if a mark would be cut off on a round home-screen icon. Commit what it makes.
 
 Friends Electricals and the studio have only a bitmap logo, so they have no `icon.svg`; their tab uses the 32 px PNG.
+
+`"small": true` in `list.json` takes `icons/source/<product>-small.svg` for 16 and 32 px. No product uses it yet; a drawing for the studio is ready and waits for the owner's yes.
