@@ -3,7 +3,7 @@
   {"product": "store", "name": "eCapps Store", "short": "Store", "theme": "#10ac84", "start": "/", "display": "standalone", "description": "Sell online, with stock shared with the counter."},
   {"product": "pos", "name": "eCapps POS", "short": "POS", "theme": "#ff9f43", "start": "/", "display": "standalone", "windows": true, "description": "Billing at the counter, with stock shared with your online store."},
   {"product": "hr", "name": "eCapps HR", "short": "HR", "theme": "#4338ca", "start": "/", "display": "standalone", "description": "Attendance, expenses and payroll for your staff."},
-  {"product": "masterflow", "name": "MasterFlow", "short": "MasterFlow", "theme": "#2e86de", "start": "/", "display": "standalone", "description": "Admissions, attendance and exams for schools and colleges."},
+  {"product": "masterflow", "name": "MasterFlow", "short": "MasterFlow", "theme": "#2152d9", "start": "/", "display": "standalone", "description": "Admissions, attendance and exams for schools and colleges."},
   {"product": "pixos", "name": "PixOS", "short": "PixOS", "start": "/studio", "display": "standalone", "description": "Share photo galleries with your clients."},
   {"product": "madhu-manish-studio", "name": "Madhu Manish Digi Tech Studio", "short": "Madhu Manish", "theme": "#ffffff", "start": "/", "display": "browser", "bitmap": true},
   {"product": "inv8", "name": "Inv8", "short": "Inv8", "theme": "#e056fd", "start": "/companies", "display": "standalone", "description": "Invitations, guest replies and check-in at the door."},

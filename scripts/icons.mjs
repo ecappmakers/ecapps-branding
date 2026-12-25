@@ -1,4 +1,5 @@
 // Makes every tab and home-screen file in icons/<product>/ from icons/source/*.svg and icons/list.json.
+// "small": true in the list takes icons/source/<product>-small.svg for 16 and 32 px and for icon.svg.
 // Run: npm run icons. It draws with the Edge or Chrome of this PC (or the one named in BROWSER) and needs no package.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -32,9 +33,9 @@ function read(name) {
 const closer = svg => svg.replace(/viewBox="([^"]+)"/, (_, box) => { const [x, y, w] = box.split(' ').map(Number), cut = w * 0.055; return `viewBox="${x + cut} ${y + cut} ${w - 2 * cut} ${w - 2 * cut}"`; });
 
 const jobs = list.flatMap(p => {
-  const tab = read(p.product), home = read(p.product + '-maskable');
+  const tab = read(p.product), home = read(p.product + '-maskable'), small = p.small ? read(p.product + '-small') : tab;
   return [
-    ...[16, 32, 48, 192, 512].map(size => ({ product: p.product, file: `icon-${size}.png`, svg: tab, size })),
+    ...[16, 32, 48, 192, 512].map(size => ({ product: p.product, file: `icon-${size}.png`, svg: size < 48 ? small : tab, size })),
     ...(p.windows ? [{ product: p.product, file: 'icon-256.png', svg: tab, size: 256 }] : []),
     { product: p.product, file: 'apple-touch-icon.png', svg: closer(home), size: 180 },
     ...[192, 512].map(size => ({ product: p.product, file: `icon-maskable-${size}.png`, svg: home, size })),
@@ -116,7 +117,7 @@ for (const p of list) {
   const all = png[p.product], files = { ...all };
   files['favicon.ico'] = ico([all['icon-16.png'], all['icon-32.png'], all['icon-48.png']]);
   if (p.windows) files['windows.ico'] = ico([16, 32, 48, 256].map(s => all[`icon-${s}.png`]));
-  if (!p.bitmap) files['icon.svg'] = read(p.product).replace(/\s*<!--[\s\S]*?-->/g, '').replace(/\n\s*/g, '') + '\n';
+  if (!p.bitmap) files['icon.svg'] = read(p.product + (p.small ? '-small' : '')).replace(/\s*<!--[\s\S]*?-->/g, '').replace(/\n\s*/g, '') + '\n';
   files['manifest.json'] = JSON.stringify({
     name: p.name, short_name: p.short, ...(p.description && { description: p.description }), lang: 'en-IN', id: p.start, start_url: p.start, ...(p.scope && { scope: p.scope }), display: p.display, background_color: '#ffffff', ...(p.theme && { theme_color: p.theme }),
     icons: ['icon', 'icon-maskable'].flatMap(n => [192, 512].map(s => ({ src: `${n}-${s}.png`, sizes: `${s}x${s}`, type: 'image/png', purpose: n === 'icon' ? 'any' : 'maskable' }))),

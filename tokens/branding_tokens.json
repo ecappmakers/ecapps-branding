@@ -46,10 +46,7 @@
         "dark_soft": "#1a2547",
         "dark_on_color": "#001a52"
       },
-      "icon": "logos/masterflow/icon.svg",
-      "icon_small": "logos/masterflow/icon-small.svg",
-      "icon_full": "logos/masterflow/icon-full.svg",
-      "icon_one_colour": "logos/masterflow/icon-one-colour.svg"
+      "icon": "icons/masterflow/icon.svg"
     },
     "friends_electricals": {
       "brand_color": "#f39c12",
