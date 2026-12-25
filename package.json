@@ -33,8 +33,9 @@
   "scripts": {
     "illustrations": "node scripts/illustrations.mjs",
     "gallery": "node scripts/gallery.mjs",
-    "icons": "node scripts/icons.mjs",
-    "test": "node --test scripts/apply.test.mjs",
+    "icons": "node scripts/icons.mjs && node scripts/logos.mjs",
+    "logos": "node scripts/logos.mjs",
+    "test": "node --test scripts/apply.test.mjs scripts/logos.test.mjs",
     "build": "tsc"
   },
   "repository": {

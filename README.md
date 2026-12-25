@@ -51,6 +51,8 @@ One folder per product in `icons/`: `icon.svg` for the tab, `favicon.ico`, PNGs 
 
 They show the marks the products already have. The drawings are in `icons/source/`; names, colours and start pages are in `icons/list.json`. After a change there run `npm run icons`. It uses the Edge or Chrome of the PC and no package, and it stops if a mark would be cut off on a round home-screen icon. Commit what it makes.
 
+The marks in `src/index.ts` (`logoSvg`, for the row of other apps, sign-in pages and lists of apps) are these icons too. `npm run logos` copies them, `npm run icons` does it as well, and `npm test` fails when one differs. Run `npm run build` afterwards. eCapps itself keeps its logo of three lines, because its icon has no ground.
+
 Friends Electricals and the studio have only a bitmap logo, so they have no `icon.svg`; their tab uses the 32 px PNG.
 
 `"small": true` in `list.json` takes `icons/source/<product>-small.svg` for 16 and 32 px. No product uses it yet; a drawing for the studio is ready and waits for the owner's yes.
