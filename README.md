@@ -37,7 +37,17 @@ Use this path, with `/src/`: the apps' Dockerfiles copy only `src`. Load `src/il
 
 ## Tab and home-screen icons
 
-One folder per product in `icons/`, ready to copy: `icon.svg` for the tab, `favicon.ico`, PNGs in 16, 32, 48, 192 and 512 px, `apple-touch-icon.png` (180 px), two maskable icons for Android's home screen, `manifest.json` and the lines for the page head in `head.html`. POS also has `windows.ico`.
+Apps don't keep copies. Each runs this before every build and local start, and gets the newest icons or a failed build:
+
+```
+"branding": "node ../ecapps-branding/scripts/apply.mjs store public src/index.html",
+"prestart": "npm run branding",
+"prebuild": "npm run branding"
+```
+
+It copies `icons/store/` into `public` and puts the lines of `head.html` into the index page. The Dockerfile must copy `icons` and `scripts` of this repository, not only `src`. The line with `data-product` tells the shared header (`ec-product-logo` in ecframework) which picture is the product's logo. `npm test` checks all products.
+
+One folder per product in `icons/`: `icon.svg` for the tab, `favicon.ico`, PNGs in 16, 32, 48, 192 and 512 px, `apple-touch-icon.png` (180 px), two maskable icons for Android's home screen, `manifest.json` and the lines for the page head in `head.html`. POS also has `windows.ico`.
 
 They show the marks the products already have. The drawings are in `icons/source/`; names, colours and start pages are in `icons/list.json`. After a change there run `npm run icons`. It uses the Edge or Chrome of the PC and no package, and it stops if a mark would be cut off on a round home-screen icon. Commit what it makes.
 
