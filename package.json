@@ -12,10 +12,26 @@
       "require": "./dist/index.js",
       "default": "./src/index.ts"
     },
+    "./illustrations": {
+      "types": "./dist/illustrations/index.d.ts",
+      "import": "./dist/illustrations/index.js",
+      "require": "./dist/illustrations/index.js",
+      "default": "./src/illustrations/index.ts"
+    },
+    "./src/illustrations": {
+      "types": "./dist/illustrations/index.d.ts",
+      "import": "./dist/illustrations/index.js",
+      "require": "./dist/illustrations/index.js",
+      "default": "./src/illustrations/index.ts"
+    },
+    "./illustrations/illustrations.css": "./src/illustrations/illustrations.css",
+    "./illustrations/*": "./illustrations/*",
     "./logos/*": "./logos/*",
     "./tokens/*": "./tokens/*"
   },
   "scripts": {
+    "illustrations": "node scripts/illustrations.mjs",
+    "gallery": "node scripts/gallery.mjs",
     "build": "tsc"
   },
   "repository": {
